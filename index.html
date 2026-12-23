@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grupo Mulheres no Marrocos 2027 | Mania de Viagem</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --accent:#B4532A; --accent-d:#93421F; --accent-l:#F6E7DC;
+  --ink:#16110E; --text:#3B332E; --muted:#7A6F68; --line:#E7E0D9;
+  --bg:#FFFFFF; --soft:#F4EFEA;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--text);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.wrap{width:min(1180px,100% - 48px);margin:0 auto}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;color:var(--ink);letter-spacing:-.03em;line-height:1.1;font-weight:600}
+h2{font-size:clamp(1.85rem,4vw,3rem)}
+.lead{font-size:1.05rem;color:var(--muted);max-width:620px}
+.script{font-family:Allura,cursive;font-weight:400;letter-spacing:0;color:var(--accent);font-size:1.35em;line-height:.8}
+section{padding:110px 0}
+.kicker{font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px;display:block}
+
+.btn{display:inline-flex;align-items:center;justify-content:space-between;gap:42px;background:var(--accent);color:#fff;border:0;cursor:pointer;font-weight:500;font-size:1rem;padding:18px 26px;border-radius:12px;transition:.25s}
+.btn:hover{background:var(--accent-d)}
+.btn svg{transition:transform .25s}
+.btn:hover svg{transform:translateX(4px)}
+.btn.white{background:#fff;color:var(--accent)}
+.lnk{display:inline-flex;align-items:center;gap:10px;color:var(--accent);font-weight:500;font-size:.98rem;cursor:pointer}
+.lnk:after{content:"↗";font-size:1rem;transition:transform .2s}
+.lnk:hover:after{transform:translate(2px,-2px)}
+
+/* escassez */
+.dotlive{display:inline-block;width:7px;height:7px;border-radius:50%;background:#FF9A6B;animation:pulse 1.6s infinite;flex:none}
+@keyframes pulse{50%{opacity:.3}}
+.strip{background:var(--accent);color:#fff;font-size:.84rem;text-align:center;padding:9px 16px;cursor:pointer;display:flex;justify-content:center;align-items:center;gap:10px}
+.strip b{font-weight:600}
+.strip u{text-underline-offset:3px}
+.slots{max-width:540px;margin:0 0 30px}
+.slots .row{display:flex;justify-content:space-between;font-size:.86rem;margin-bottom:8px}
+.slots .row b{color:#FFB48C}
+.bar{height:8px;border-radius:99px;background:rgba(255,255,255,.18);overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#FFB48C,var(--accent));transition:width 1.6s cubic-bezier(.2,.8,.2,1)}
+.left-chip{display:inline-flex;align-items:center;gap:8px;background:var(--accent-l);color:var(--accent-d);font-weight:600;font-size:.82rem;padding:8px 14px;border-radius:999px;margin-bottom:18px}
+.left-chip .dotlive{background:var(--accent)}
+
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:60;transition:.3s}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+header .logo img{height:44px}
+header .logo .dark{display:none}
+header nav{display:flex;gap:30px;font-size:.92rem;color:#fff}
+header nav a{opacity:.85}
+header nav a:hover{opacity:1}
+header .hdr-cta{background:#fff;color:var(--accent);padding:11px 18px;border-radius:10px;font-weight:600;font-size:.9rem;border:0;cursor:pointer}
+header .burger{display:none;background:none;border:0;cursor:pointer;width:32px;height:32px;position:relative}
+header .burger i{position:absolute;left:4px;right:4px;height:1.6px;background:#fff}
+header .burger i:nth-child(1){top:11px}header .burger i:nth-child(2){top:19px}
+header.solid .bar-wrap{background:rgba(255,255,255,.96);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+header.solid nav{color:var(--ink)}
+header.solid .logo .light{display:none}header.solid .logo .dark{display:block}
+header.solid .hdr-cta{background:var(--accent);color:#fff}
+header.solid .burger i{background:var(--ink)}
+.mnav{position:fixed;top:110px;left:0;right:0;background:#fff;z-index:59;padding:16px 24px 28px;display:none;flex-direction:column;gap:4px;box-shadow:0 20px 40px -20px rgba(0,0,0,.25)}
+.mnav.open{display:flex}
+.mnav a{padding:14px 0;border-bottom:1px solid var(--line);font-weight:500;color:var(--ink)}
+.mnav .btn{margin-top:18px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;padding:150px 0 64px;background:#0d0907;overflow:hidden}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.08)}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.3) 0%,rgba(0,0,0,0) 28%,rgba(10,6,4,.55) 55%,#0d0907 100%)}
+.hero .credit{position:absolute;z-index:2;right:24px;top:140px;text-align:right;font-size:.75rem;line-height:1.35;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.hero .credit b{display:block;font-size:.85rem}
+.hero .wrap{position:relative;z-index:2}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:.76rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.22);padding:8px 14px;border-radius:999px;margin-bottom:22px}
+.hero h1{color:#fff;font-size:clamp(2.6rem,7vw,5.2rem);max-width:820px;margin-bottom:20px}
+.hero h1 .script{color:#FFB48C}
+.hero p{max-width:540px;font-size:1.08rem;opacity:.9;margin-bottom:22px}
+.riochip{display:flex;gap:12px;align-items:center;max-width:540px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(8px);border-radius:14px;padding:14px 16px;margin-bottom:26px;font-size:.92rem}
+.riochip svg{flex:none}
+.riochip b{display:block;font-size:.98rem}
+.hero-facts{display:flex;gap:34px;flex-wrap:wrap;margin-top:40px;padding-top:24px;border-top:1px solid rgba(255,255,255,.16);font-size:.92rem}
+.hero-facts small{display:block;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;opacity:.6}
+
+.ph{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/3}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph:after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.45))}
+.ph .tag{position:absolute;z-index:2;right:16px;bottom:16px;color:#fff;text-align:right;font-size:.72rem;line-height:1.35;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.ph .tag b{display:block;font-size:.85rem}
+
+/* carrossel */
+.carousel-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:40px}
+.carousel-head h2{max-width:640px}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px max(24px,calc((100vw - 1180px)/2)) 8px;scroll-padding:0 max(24px,calc((100vw - 1180px)/2))}
+.rail::-webkit-scrollbar{display:none}
+.card{flex:0 0 330px;scroll-snap-align:start;border:1px solid var(--line);border-radius:18px;background:#fff;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:border-color .25s,box-shadow .25s}
+.card:hover{border-color:#d7cbbf;box-shadow:0 18px 40px -24px rgba(60,35,20,.35)}
+.card .im{height:210px;overflow:hidden;position:relative}
+.card .im img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.card:hover .im img{transform:scale(1.06)}
+.card .ic{position:absolute;left:16px;top:16px;width:52px;height:52px;border-radius:12px;background:#fff;display:grid;place-items:center;line-height:1}
+.card .ic small{display:block;font-size:.55rem;letter-spacing:.14em;color:var(--muted);font-weight:600}
+.card .ic b{font:700 1.15rem "Inter Tight";color:var(--accent)}
+.card .body{padding:22px 22px 0;flex:1;display:flex;flex-direction:column}
+.card .date{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.card h3{font-size:1.2rem;margin-bottom:10px;letter-spacing:-.02em}
+.card p{color:var(--muted);font-size:.92rem;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.card .foot{margin:22px 22px 0;padding:18px 0 22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:.8rem;color:var(--muted)}
+.card .foot .lnk{font-size:.9rem;white-space:nowrap}
+.ctrl{display:flex;align-items:center;justify-content:center;gap:26px;margin-top:34px}
+.ctrl button{background:none;border:0;cursor:pointer;color:var(--ink);padding:6px;display:grid;place-items:center}
+.dots{display:flex;gap:7px;align-items:center}
+.dots i{width:7px;height:7px;border-radius:99px;background:#D6CCC2;transition:.3s;cursor:pointer}
+.dots i.on{width:30px;background:var(--accent)}
+.center-cta{text-align:center;margin-top:44px}
+
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px}
+.fc .ph{aspect-ratio:5/4;margin-bottom:22px}
+.fc h3{font-size:1.3rem;margin-bottom:10px}
+.fc p{color:var(--muted);font-size:.97rem;margin-bottom:14px}
+
+/* comparativo */
+.soft{background:var(--soft)}
+.head{text-align:center;max-width:620px;margin:0 auto 44px}
+.head h2{margin-bottom:14px}
+.head p{color:var(--muted)}
+.table{max-width:860px;margin:0 auto;background:#fff;border-radius:20px;overflow:hidden}
+.trow{display:grid;grid-template-columns:1.4fr 1fr 1fr;border-bottom:1px solid var(--line)}
+.trow:last-child{border-bottom:0}
+.trow>div{padding:22px 20px;display:flex;align-items:center;font-size:.95rem}
+.trow>div:first-child{font-weight:600;color:var(--ink)}
+.trow>div:nth-child(2){background:var(--accent-l);justify-content:center;text-align:center;color:var(--accent-d);font-weight:500}
+.trow>div:nth-child(3){justify-content:center;text-align:center;color:var(--muted);background:#FAF8F6}
+.trow.th>div{font-family:"Inter Tight";font-weight:600;font-size:1rem;padding:24px 20px}
+.trow.th>div:nth-child(2){background:var(--accent);color:#fff}
+.trow.th>div:nth-child(3){color:var(--ink)}
+.note{text-align:center;font-size:.8rem;color:var(--muted);margin-top:20px}
+
+/* hotéis */
+.hlist{display:grid;gap:96px;margin-top:64px}
+.hotel{display:grid;grid-template-columns:1.15fr 1fr;gap:64px;align-items:center}
+.hotel:nth-child(even) .ph{order:2}
+.hotel .ph{aspect-ratio:16/11}
+.hotel small{font-size:.76rem;letter-spacing:.14em;color:var(--accent);font-weight:600;text-transform:uppercase}
+.hotel h3{font-size:clamp(1.6rem,3vw,2.2rem);margin:10px 0 16px}
+.hotel p{color:var(--muted);margin-bottom:20px;font-size:1.02rem}
+.badge{display:inline-block;font-size:.75rem;font-weight:600;background:var(--soft);color:var(--text);padding:6px 12px;border-radius:999px;margin-bottom:18px}
+.roommate{margin-top:96px;background:var(--soft);border-radius:20px;padding:36px;display:flex;gap:24px;align-items:center}
+.roommate .ico{flex:none;width:56px;height:56px;border-radius:14px;background:#fff;display:grid;place-items:center}
+.roommate h3{font-size:1.2rem;margin-bottom:6px}
+.roommate p{color:var(--muted)}
+
+/* descubra */
+.big{max-width:820px}
+.big h2{font-size:clamp(2.2rem,5vw,3.8rem);margin-bottom:26px}
+.big p{font-size:1.1rem;color:var(--muted);margin-bottom:16px;max-width:640px}
+.mosaic{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:220px 220px;gap:14px;margin-top:56px}
+.mosaic img{width:100%;height:100%;object-fit:cover;border-radius:18px}
+.mosaic img:first-child{grid-row:span 2}
+.quote{margin-top:56px;display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center;max-width:820px}
+.quote .q{font-family:Allura,cursive;font-size:5rem;line-height:.6;color:var(--accent)}
+.quote p{font-family:"Inter Tight";font-size:clamp(1.2rem,2.4vw,1.6rem);color:var(--ink);letter-spacing:-.02em;line-height:1.3}
+.quote span{display:block;margin-top:10px;font-family:Inter;font-size:.88rem;color:var(--muted);letter-spacing:0}
+.expert{margin-top:72px;display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center;background:var(--soft);border-radius:24px;padding:28px}
+.expert .ph{aspect-ratio:4/5}
+.expert h3{font-size:clamp(1.5rem,2.8vw,2.1rem);margin-bottom:16px}
+.expert p{color:var(--muted);font-size:1.02rem;margin-bottom:24px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:24px}
+.stats div{background:#fff;border-radius:14px;padding:16px}
+.stats b{display:block;font:600 1.5rem "Inter Tight";color:var(--accent);letter-spacing:-.03em}
+.stats span{font-size:.8rem;color:var(--muted);line-height:1.3;display:block}
+.expert blockquote{font-family:"Inter Tight";font-size:1.08rem;color:var(--ink);border-left:3px solid var(--accent);padding-left:16px;line-height:1.45}
+.map{margin-top:72px;border:1px solid var(--line);border-radius:20px;padding:14px;background:#fff}
+.map img{border-radius:12px;width:100%}
+
+/* inclui */
+.inc-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:20px;margin-top:48px}
+.panel{background:var(--soft);border-radius:20px;padding:34px}
+.panel h3{font-size:1.25rem;margin-bottom:22px}
+.checks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.checks li{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:.94rem}
+.checks li svg{flex:none;margin-top:3px}
+.checks li.hl{font-weight:600;color:var(--ink)}
+.nope{margin-top:26px}
+.nope h4{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:10px;font-weight:600}
+.nope p{font-size:.88rem;color:var(--muted)}
+.fl{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:16px 0;border-bottom:1px solid var(--line)}
+.fl:last-of-type{border-bottom:0}
+.fl b{font-family:"Inter Tight";font-size:1.15rem;color:var(--ink);letter-spacing:-.01em}
+.fl .tm{text-align:right;font-weight:600;color:var(--ink)}
+.fl small{color:var(--muted);font-size:.82rem}
+.fl.rio b{color:var(--accent)}
+.vip{margin-top:18px;background:var(--ink);color:#fff;border-radius:14px;padding:16px 18px;font-size:.9rem}
+.price{margin-top:20px;display:grid;grid-template-columns:1fr 1fr;border-radius:20px;overflow:hidden}
+.price .l{background:var(--ink);color:#fff;padding:42px}
+.price .l small{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;opacity:.65}
+.price .val{font:600 clamp(2.4rem,5vw,3.6rem) "Inter Tight";letter-spacing:-.04em;margin:12px 0 6px}
+.price .val span{font-size:.45em;opacity:.8}
+.price .l p{opacity:.75;margin-bottom:22px}
+.price .l .urg{display:flex;align-items:center;gap:10px;font-size:.9rem;color:#FFB48C;margin-bottom:24px;font-weight:500}
+.price .r{background:var(--soft);padding:30px 36px}
+.pr{display:flex;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);font-size:.94rem}
+.pr:last-of-type{border-bottom:0}
+.pr em{display:block;font-style:normal;font-size:.8rem;color:var(--muted)}
+.pr b{white-space:nowrap;color:var(--ink)}
+.price .r .note{text-align:left;margin-top:10px}
+
+/* faq */
+.faq .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px}
+.faq .grid h2{margin-bottom:18px}
+.faq .grid>div:first-child p{color:var(--muted);margin-bottom:26px}
+details{border-bottom:1px solid var(--line)}
+details:first-child{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:24px 0;font-family:"Inter Tight";font-weight:600;font-size:1.08rem;color:var(--ink);display:flex;justify-content:space-between;gap:20px;letter-spacing:-.01em}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";flex:none;width:12px;height:12px;border-right:1.6px solid var(--accent);border-bottom:1.6px solid var(--accent);transform:rotate(45deg);margin-top:4px;transition:.3s}
+details[open] summary:after{transform:rotate(-135deg);margin-top:10px}
+details .a{padding:0 0 24px;color:var(--muted);font-size:.97rem;max-width:640px}
+details .a ul{margin:6px 0 0 18px}
+
+/* final */
+.final{position:relative;color:#fff;padding:150px 0 120px;background:#0d0907;overflow:hidden}
+.final .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.final:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(13,9,7,.2),#0d0907 92%)}
+.final .wrap{position:relative;z-index:2}
+.final h2{color:#fff;font-size:clamp(2.2rem,5.5vw,4.2rem);max-width:820px;margin:8px 0 20px}
+.final .script{color:#FFB48C;font-size:2.4rem}
+.final p{max-width:540px;opacity:.85;margin-bottom:26px;font-size:1.06rem}
+footer{background:#0d0907;color:#9C918A;font-size:.84rem;border-top:1px solid #2A221D}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:28px 0}
+footer img{height:38px}
+.wa{position:fixed;right:20px;bottom:20px;z-index:55;width:56px;height:56px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 30px -10px rgba(0,0,0,.45)}
+
+/* modais */
+.modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(13,9,7,.6);backdrop-filter:blur(4px)}
+.modal.open{display:flex;animation:fd .25s}
+@keyframes fd{from{opacity:0}}
+.mbox{background:#fff;border-radius:22px;width:min(540px,100%);max-height:92vh;overflow:auto;position:relative}
+.x{position:absolute;top:14px;right:14px;z-index:3;width:38px;height:38px;border-radius:50%;border:0;background:#fff;cursor:pointer;font-size:1.05rem;box-shadow:0 6px 20px -6px rgba(0,0,0,.3)}
+.mtop{height:170px;position:relative}
+.mtop img{width:100%;height:100%;object-fit:cover}
+.mtop .left-chip{position:absolute;left:20px;bottom:4px;margin:0;background:#fff}
+.mbody{padding:28px 30px 30px}
+.mbody h3{font-size:1.55rem;margin-bottom:6px}
+.mbody .sub{color:var(--muted);font-size:.95rem;margin-bottom:24px}
+.field{margin-bottom:18px}
+.field>label{display:block;font-size:.84rem;font-weight:600;color:var(--ink);margin-bottom:8px}
+.field input,.field select{width:100%;font:400 1rem Inter,sans-serif;padding:15px 16px;border-radius:12px;border:1px solid var(--line);background:#FBFAF9;color:var(--ink);outline:none}
+.field input:focus,.field select:focus{border-color:var(--accent);background:#fff}
+.places{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.place{position:relative;border-radius:12px;overflow:hidden;height:86px;cursor:pointer;outline:2px solid transparent;outline-offset:2px}
+.place img{width:100%;height:100%;object-fit:cover}
+.place span{position:absolute;inset:auto 0 0;padding:5px 7px;font-size:.72rem;font-weight:600;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.place input{position:absolute;opacity:0}
+.place:has(input:checked){outline-color:var(--accent)}
+.place:has(input:checked):after{content:"✓";position:absolute;top:6px;right:6px;width:20px;height:20px;border-radius:50%;background:var(--accent);color:#fff;font-size:.7rem;display:grid;place-items:center}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:12px;align-items:center;padding:13px 14px;border:1px solid var(--line);border-radius:12px;cursor:pointer;font-size:.93rem}
+.opt input{accent-color:var(--accent);width:18px;height:18px;flex:none}
+.opt:has(input:checked){border-color:var(--accent);background:var(--accent-l)}
+.err{display:none;color:var(--accent-d);font-size:.84rem;margin-bottom:10px}
+.mbody .btn{width:100%}
+.fine{text-align:center;font-size:.76rem;color:var(--muted);margin-top:12px}
+.dm .mtop{height:300px}
+.dm .mbody p{color:var(--muted);margin:12px 0 18px}
+.dm .meals{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--ink);background:var(--soft);display:inline-block;padding:8px 12px;border-radius:8px;margin-bottom:22px}
+
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:900px){
+  header nav,header .hdr-cta{display:none}
+  header .burger{display:block}
+  section{padding:84px 0}
+  .hotel,.inc-grid,.price,.faq .grid{grid-template-columns:1fr;gap:32px}
+  .hotel:nth-child(even) .ph{order:0}
+  .feat{grid-template-columns:1fr;gap:44px}
+  .carousel-head{flex-direction:column;align-items:flex-start}
+  .card{flex-basis:82vw}
+  .rail{padding:4px 24px 8px;scroll-padding:0 24px}
+  .trow{grid-template-columns:1.2fr 1fr 1fr}
+  .trow>div{padding:18px 12px;font-size:.84rem}
+  .trow.th>div{font-size:.88rem;padding:18px 12px}
+  .hlist{gap:64px}
+  .mosaic{grid-template-columns:1fr 1fr;grid-template-rows:180px 140px 140px}
+  .mosaic img:first-child{grid-column:span 2;grid-row:auto}
+  .checks{grid-template-columns:1fr}
+  .price .l,.price .r,.panel{padding:28px 24px}
+  .hero{padding-bottom:44px}
+  .hero .credit{top:124px}
+  .btn{width:100%}
+  .hero-facts{gap:20px 28px}
+  .expert{grid-template-columns:1fr;gap:28px;padding:18px}
+  .expert .ph{aspect-ratio:4/3}
+  .stats{grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .stats div{padding:12px}
+  .stats b{font-size:1.15rem}
+  .roommate{flex-direction:column;align-items:flex-start;padding:28px}
+  .strip{font-size:.78rem}
+}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="strip" data-lead><span class="dotlive"></span><span><b>Últimas <span class="vg">4</span> vagas</b> para o Marrocos 2027. <u>Garanta a sua agora</u></span></div>
+  <div class="bar-wrap">
+    <div class="wrap">
+      <a class="logo" href="#top">
+        <img class="light" src="https://maniadeviagem.com.br/wp-content/uploads/2024/10/Mania_de_Viagem-branco-2-1024x540.png" alt="Mania de Viagem">
+        <img class="dark" src="https://maniadeviagem.com.br/wp-content/uploads/2023/02/Mania_de_Viagem-preto-2-1024x540.png" alt="Mania de Viagem">
+      </a>
+      <nav>
+        <a href="#roteiro">Roteiro</a>
+        <a href="#comparativo">Por que com a gente</a>
+        <a href="#hospedagens">Hospedagens</a>
+        <a href="#inclui">O que inclui</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <button class="hdr-cta" data-lead>Garantir minha vaga</button>
+      <button class="burger" id="burger" aria-label="Menu"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+<div class="mnav" id="mnav">
+  <a href="#roteiro">Roteiro</a>
+  <a href="#comparativo">Por que com a gente</a>
+  <a href="#hospedagens">Hospedagens</a>
+  <a href="#inclui">O que inclui</a>
+  <a href="#duvidas">Dúvidas</a>
+  <button class="btn" data-lead>Garantir minha vaga <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+</div>
+
+<!-- 1. HERO -->
+<section class="hero" id="top">
+  <img class="bg" src="https://images.unsplash.com/photo-1662009867642-933d25d401fe?w=2000&q=80&auto=format&fit=crop" alt="Caravana no deserto do Saara">
+  <div class="credit"><b>Dia 4 • Deserto do Saara</b>Dunas de Erg Chebbi, Merzouga</div>
+  <div class="wrap">
+    <span class="pill"><span class="dotlive"></span><span>Últimas <span class="vg">4</span> vagas • 04 a 13 de março de 2027</span></span>
+    <h1>Grupo Mulheres no Marrocos <span class="script">2027</span></h1>
+    <p>Hotéis de luxo, uma noite inesquecível em acampamento de luxo no Saara e uma especialista com 26 anos de experiência em viagens conduzindo o grupo do embarque ao retorno.</p>
+    <div class="riochip">
+      <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#FFB48C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
+      <div><b>Aéreo incluso, saindo do Rio de Janeiro (Galeão)</b>Voo TAP já está no valor do pacote. Embarque em grupo com a especialista Suellen Ribeiro e sala VIP.</div>
+    </div>
+    <div class="slots">
+      <div class="row"><span><span class="filled">10</span> de 14 vagas preenchidas</span><b>Restam <span class="vg">4</span></b></div>
+      <div class="bar"><i id="slotbar"></i></div>
+    </div>
+    <button class="btn" data-lead>Garantir minha vaga agora <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    <div class="hero-facts">
+      <div><small>Saída</small>Rio de Janeiro</div>
+      <div><small>Data</small>04 a 13 mar/27</div>
+      <div><small>Duração</small>9 noites</div>
+      <div><small>Aéreo</small>Incluso no pacote</div>
+      <div><small>Destinos</small>Casablanca, Fes, Saara e Marrakech</div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. ROTEIRO -->
+<section id="roteiro">
+  <div class="wrap carousel-head rv">
+    <div>
+      <span class="kicker">Roteiro dia a dia</span>
+      <h2>9 dias pelo coração do Marrocos</h2>
+    </div>
+    <p class="lead" style="max-width:420px">Cidades imperiais, Atlas Médio, as dunas de Merzouga, o Vale das Mil Kasbahs e Marrakech. Toque em um dia para ver tudo.</p>
+  </div>
+  <div class="rail" id="rail"></div>
+  <div class="ctrl">
+    <button id="prev" aria-label="Anterior"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+    <div class="dots" id="dots"></div>
+    <button id="next" aria-label="Próximo"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  </div>
+  <div class="wrap center-cta">
+    <div class="left-chip"><span class="dotlive"></span><span>Restam só <span class="vg">4</span> vagas neste grupo</span></div><br>
+    <button class="btn" data-lead>Quero viver esse roteiro <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  </div>
+</section>
+
+<!-- 3. DESCUBRA -->
+<section id="descubra" style="padding-top:40px">
+  <div class="wrap">
+    <div class="big rv">
+      <span class="kicker">Grupos exclusivos para mulheres</span>
+      <h2>Descubra o Marrocos com segurança, conforto e companhia</h2>
+      <p>Muitas mulheres se sentem inseguras ao planejar uma viagem internacional ou ao pensar em viajar sozinhas. Na Mania de Viagem, criamos grupos exclusivos para quem quer viver experiências transformadoras num ambiente seguro, leve e acolhedor. Você viaja em grupo, com guia local em português, transfers privativos e a Suellen Ribeiro, especialista com 26 anos de experiência em viagens, conduzindo o grupo do embarque ao retorno.</p>
+      <p>Esta jornada une a modernidade de Casablanca, a história de Rabat, o labirinto místico de Fes, uma noite mágica no deserto e a vibração de Marrakech. Não repetimos roteiro. O grupo tem 14 vagas e restam só <span class="vg">4</span>.</p>
+      <a class="lnk" data-lead>Tirar dúvida com a equipe</a>
+    </div>
+    <div class="mosaic rv">
+      <img src="https://maniadeviagem.com.br/wp-content/uploads/2024/10/VIAGEM-GRUPO-DE-MULHERES-2.jpg" alt="">
+      <img src="https://maniadeviagem.com.br/wp-content/uploads/2024/10/VIAGEM-GRUPO-DE-MULHERES-3.jpg" alt="">
+      <img src="https://maniadeviagem.com.br/wp-content/uploads/2024/10/VIAGEM-GRUPO-DE-MULHERES-4.jpg" alt="">
+      <img src="https://maniadeviagem.com.br/wp-content/uploads/2024/10/VIAGEM-GRUPO-DE-MULHERES-6.jpg" alt="">
+      <img src="https://maniadeviagem.com.br/wp-content/uploads/2024/10/VIAGEM-GRUPO-DE-MULHERES-7.jpg" alt="">
+    </div>
+    <div class="expert rv">
+      <div class="ph"><img src="https://maniadeviagem.com.br/wp-content/uploads/2024/10/VIAGEM-GRUPO-DE-MULHERES.jpg" alt="Suellen Ribeiro com grupo da Mania de Viagem"><div class="tag"><b>Suellen Ribeiro</b>Mania de Viagem</div></div>
+      <div>
+        <span class="kicker">Quem conduz o grupo</span>
+        <h3>Suellen Ribeiro, especialista em viagens em grupo para mulheres</h3>
+        <p>Há 26 anos a Suellen desenha viagens com curadoria premium e personalizada. Ela já levou grupos de mulheres para Japão, Itália e França. No Marrocos, é ela quem acompanha o grupo do embarque no Rio ao retorno e resolve qualquer imprevisto no caminho.</p>
+        <div class="stats">
+          <div><b>26 anos</b><span>desenhando viagens</span></div>
+          <div><b>22 mil+</b><span>acompanham no Instagram</span></div>
+          <div><b>Grupos</b><span>exclusivos para mulheres</span></div>
+        </div>
+        <blockquote>“Esteja de coração aberto, disposta a caminhar e desbravar esse mundão com novas amigas que você vai levar para sempre.”</blockquote>
+      </div>
+    </div>
+    <div class="map rv"><img src="https://s3.sa-east-1.amazonaws.com/ideiasdeviagem/public/cmeri42f300lrle04kxk0ig4k/editor/cmj7jyvyz0000js04tp0osszv/cmrjr7xgs00010ajcgtvre34u.png" alt="Mapa da rota"></div>
+  </div>
+</section>
+
+<!-- 4. COMPARATIVO -->
+<section class="soft" id="comparativo">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>Compare e escolha viajar com segurança</h2>
+      <p>Na Mania de Viagem você só faz a mala. Segurança, logística e aéreo já estão resolvidos para você viver o Marrocos no seu ritmo.</p>
+    </div>
+    <div class="table rv">
+      <div class="trow th"><div></div><div>Mania de Viagem</div><div>Por conta própria</div></div>
+      <div class="trow"><div>Segurança</div><div>Grupo, guia local e especialista sempre por perto</div><div>Sozinha em um país desconhecido</div></div>
+      <div class="trow"><div>Quem conduz</div><div>Especialista com 26 anos de experiência</div><div>Imprevistos resolvidos sozinha</div></div>
+      <div class="trow"><div>Hospedagem</div><div>Hotéis de luxo e acampamento no Saara</div><div>Pesquisa e risco na escolha</div></div>
+      <div class="trow"><div>Quarto</div><div>Formulário de compatibilidade</div><div>Pagar single caro</div></div>
+      <div class="trow"><div>Deslocamentos</div><div>Transfers e tours privativos</div><div>Negociar transporte local</div></div>
+      <div class="trow"><div>Passagem aérea</div><div>Inclusa, saindo do Rio</div><div>Comprada por fora, no câmbio do dia</div></div>
+      <div class="trow"><div>Seguro e sala VIP</div><div>Inclusos no pacote</div><div>Custos extras à parte</div></div>
+      <div class="trow"><div>Companhia</div><div>Grupo de 14 mulheres</div><div>Viajar sem companhia</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. EQUIPADA -->
+<section>
+  <div class="wrap">
+    <div class="rv" style="max-width:680px">
+      <span class="kicker">Experiência completa</span>
+      <h2>Uma viagem equipada com tudo que você precisa</h2>
+    </div>
+    <div class="feat">
+      <div class="fc rv"><div class="ph"><img src="https://images.unsplash.com/photo-1719084198651-5ac167cb3e6e?w=900&q=80&auto=format&fit=crop" alt="Fes"><div class="tag"><b>Fes El Bali</b>Patrimônio da UNESCO</div></div><h3>Cidades imperiais em detalhes</h3><p>Casablanca, Rabat, Fes, Ouarzazate e Marrakech com guia em português e tours privativos diários.</p><a class="lnk" href="#roteiro">Ver roteiro completo</a></div>
+      <div class="fc rv"><div class="ph"><img src="https://images.unsplash.com/photo-1613169620329-6785c004d900?w=900&q=80&auto=format&fit=crop" alt="Acampamento no Saara"><div class="tag"><b>Merzouga</b>Noite sob as estrelas</div></div><h3>Noite de luxo no Saara</h3><p>Aventura em 4x4 pelas dunas douradas de Erg Chebbi e hospedagem sob o céu estrelado.</p><a class="lnk" href="#hospedagens">Conhecer o acampamento</a></div>
+      <div class="fc rv"><div class="ph"><img src="https://maniadeviagem.com.br/wp-content/uploads/2024/10/VIAGEM-GRUPO-DE-MULHERES.jpg" alt="Grupo Mania de Viagem"><div class="tag"><b>Suellen Ribeiro</b>26 anos desenhando viagens</div></div><h3>Conduzido por uma especialista</h3><p>A Suellen conduz o grupo do embarque no Rio ao retorno, com 26 anos de experiência para resolver qualquer imprevisto.</p><a class="lnk" href="#inclui">Ver o que está incluído</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. HOTEIS -->
+<section id="hospedagens">
+  <div class="wrap">
+    <div class="rv" style="max-width:680px">
+      <span class="kicker">Hospedagens de luxo</span>
+      <h2>Hotéis de luxo para descansar depois de cada dia</h2>
+    </div>
+    <div class="hlist">
+      <div class="hotel rv"><div class="ph"><img src="https://images.unsplash.com/photo-1697666326566-a405766d995f?w=1300&q=80&auto=format&fit=crop" alt="Acampamento de luxo"><div class="tag"><b>Erg Chebbi</b>Merzouga</div></div><div><small>Merzouga • Saara</small><h3>Yakout Merzouga Luxury Camp</h3><span class="badge">Experiência única</span><p>Tendas de luxo entre as dunas de Erg Chebbi, com cama confortável, banheiro privativo e céu estrelado.</p><a class="lnk" target="_blank" href="https://www.google.com/maps/search/Yakout+Merzouga+Luxury+Camp">Ver no Maps</a></div></div>
+      <div class="hotel rv"><div class="ph"><img src="https://s3.sa-east-1.amazonaws.com/ideiasdeviagem/cmst1o7wb0007g60am1of1lrv/photos/cmst1o2iu00000aje3e4vd3mo.jpeg.small.jpg" alt="Dellarosa"></div><div><small>Marrakech</small><h3>Dellarosa Hotel Suites &amp; Spa</h3><span class="badge">Boutique • Piscina • Spa</span><p>Decoração marroquina contemporânea, piscina, spa e ambiente intimista na Cidade Vermelha.</p><a class="lnk" target="_blank" href="https://www.google.com/maps/search/Dellarosa+Hotel+Suites+Spa+Marrakech">Ver no Maps</a></div></div>
+      <div class="hotel rv"><div class="ph"><img src="https://s3.sa-east-1.amazonaws.com/ideiasdeviagem/cmrjpaz1n0014jh0ajtsymt2b/photos/cmrjp9lj4000109kq8tud3642.jpg.small.jpg" alt="Riad Salam Fes"></div><div><small>Fes</small><h3>Riad Salam Fes</h3><span class="badge">Riad tradicional</span><p>Riad marroquino em torno de pátio interno, com decoração artesanal digna dos antigos palácios.</p><a class="lnk" target="_blank" href="https://www.google.com/maps/search/Riad+Salam+Fes">Ver no Maps</a></div></div>
+      <div class="hotel rv"><div class="ph"><img src="https://s3.sa-east-1.amazonaws.com/ideiasdeviagem/_google/photos/ChIJHU5syZrSpw0RYiA-hakvDC4/cm7dl0kpa000q03lkd2cfemf8.jpg.small.jpg" alt="Kenzi Basma"></div><div><small>Casablanca</small><h3>Kenzi Basma Hotel</h3><span class="badge">Hotel de luxo</span><p>Bem localizado, com piscina, restaurante e academia para uma primeira noite de conforto.</p><a class="lnk" target="_blank" href="https://www.google.com/maps/search/Kenzi+Basma+Hotel+Casablanca">Ver no Maps</a></div></div>
+      <div class="hotel rv"><div class="ph"><img src="https://s3.sa-east-1.amazonaws.com/ideiasdeviagem/_google/photos/ChIJt95J9eM7lw0RN4DEn6MFt2g/cmst1gyh400020ahydhs7a3aj.jpg.small.jpg" alt="RS Karam Palace"></div><div><small>Ouarzazate</small><h3>RS Karam Palace</h3><span class="badge">Hotel de luxo</span><p>Conforto com vista para as montanhas do Atlas, na porta de entrada do deserto.</p><a class="lnk" target="_blank" href="https://www.google.com/maps/search/RS+Karam+Palace+Ouarzazate">Ver no Maps</a></div></div>
+    </div>
+    <div class="roommate rv">
+      <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.6" stroke-linecap="round"><circle cx="9" cy="8" r="3.2"/><circle cx="16.5" cy="9" r="2.6"/><path d="M3 19c.6-3.2 3-5 6-5s5.4 1.8 6 5M14.5 14.2c.6-.2 1.3-.3 2-.3 2.4 0 4.2 1.5 4.6 4.1"/></svg></div>
+      <div><h3>Não tenha medo de dividir o quarto</h3><p>Enviamos um formulário de perfil para cada viajante e encontramos a parceira de quarto mais compatível com você.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. INCLUI + VOOS + VALORES -->
+<section id="inclui">
+  <div class="wrap">
+    <div class="rv" style="max-width:680px">
+      <span class="kicker">Tudo incluído</span>
+      <h2>Você só tem que ir! O aéreo já está incluso.</h2>
+      <p class="lead" style="margin-top:16px">Aéreo saindo do Rio, hospedagem, passeios, refeições e acompanhamento. Tudo em um só pacote.</p>
+    </div>
+    <div class="inc-grid">
+      <div class="panel rv">
+        <h3>O que está incluído</h3>
+        <ul class="checks" id="checks"></ul>
+        <div class="nope"><h4>Não incluído</h4><p>Despesas com documentação, refeições não mencionadas e bebidas, gorjetas para carregadores de malas e extras pessoais como lavanderia e telefonemas.</p></div>
+      </div>
+      <div class="panel rv">
+        <h3>O aéreo já está incluso no valor</h3>
+        <div class="fl rio"><b>Rio (GIG) → Lisboa</b><span class="tm">16:35</span><small>TP 74 • 04/03 • Embarque do grupo</small><small style="text-align:right">9h40</small></div>
+        <div class="fl"><b>Lisboa → Casablanca</b><span class="tm">08:30</span><small>TP 1436 • 05/03</small><small style="text-align:right">2h30</small></div>
+        <div class="fl"><b>Marrakech → Lisboa</b><span class="tm">18:10</span><small>TP 1455 • 13/03</small><small style="text-align:right">0h45</small></div>
+        <div class="fl rio"><b>Lisboa → Rio (GIG)</b><span class="tm">23:20</span><small>TP 75 • 13/03 • Chegada 06:30</small><small style="text-align:right">10h10</small></div>
+        <div class="vip">✈ O grupo se encontra na sala VIP do Galeão e embarca junto com a Suellen, que conduz o grupo.</div>
+      </div>
+    </div>
+    <div class="price rv" id="valores">
+      <div class="l">
+        <small>✈ Aéreo incluso • Pacote completo saindo do Rio</small>
+        <div class="val">10x R$ 2.861<span>,71</span></div>
+        <p>Sem juros no cartão, por pessoa em apartamento duplo. O valor já inclui a passagem aérea TAP ida e volta pelo Rio. Você não compra voo por fora.</p>
+        <div class="urg"><span class="dotlive"></span><span>Últimas <span class="vg">4</span> vagas. Garanta a sua antes que o grupo feche.</span></div>
+        <button class="btn white" data-lead>Garantir minha vaga agora <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+      <div class="r">
+        <div class="pr"><div>Parte terrestre<em>Apto duplo • 5% de desconto à vista</em></div><b>10x R$ 2.197,00</b></div>
+        <div class="pr"><div>Passagem aérea TAP (inclusa)<em>Rio → Casablanca • Marrakech → Rio</em></div><b>10x R$ 664,71</b></div>
+        <div class="pr"><div>Upgrade aéreo<em>Parcialmente reembolsável, com assento</em></div><b>10x R$ 780,41</b></div>
+        <div class="pr"><div>Suplemento quarto single</div><b>10x R$ 370,00</b></div>
+        <div class="pr"><div>Taxa de embarque<em>Na primeira parcela</em></div><b>R$ 887,22</b></div>
+        <p class="note">Aéreo cotado em dólar, convertido no câmbio do dia e sujeito a disponibilidade.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. FAQ -->
+<section class="faq soft" id="duvidas">
+  <div class="wrap grid">
+    <div class="rv">
+      <span class="kicker">Perguntas frequentes</span>
+      <h2>Tire suas dúvidas</h2>
+      <p>Se ficou alguma pergunta, a equipe responde pelo WhatsApp.</p>
+      <button class="btn" data-lead>Falar com a equipe <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+    <div class="rv">
+      <details open><summary>Moro fora do Rio de Janeiro. Posso participar?</summary><div class="a">Pode sim. O grupo embarca junto no Galeão (GIG) em 04/03/2027, então você precisa chegar ao Rio antes do voo. Nossa equipe ajuda a encaixar o trecho da sua cidade até o Rio com folga de horário.</div></details>
+      <details><summary>Ainda dá tempo de entrar no grupo?</summary><div class="a">Restam só <span class="vg">4</span> vagas. A reserva é confirmada por ordem de fechamento, então quem garante primeiro entra no grupo.</div></details>
+      <details><summary>É seguro viajar para o Marrocos em grupo de mulheres?</summary><div class="a">O grupo viaja junto o tempo todo, com guia local em português, transfers e tours privativos do primeiro ao último dia e a Suellen Ribeiro, especialista com 26 anos de experiência em viagens, conduzindo o grupo desde o embarque no Rio. Você nunca precisa se deslocar sozinha.</div></details>
+      <details><summary>Quem é a Suellen e por que viajar com ela?</summary><div class="a">A Suellen Ribeiro está à frente da Mania de Viagem. Há 26 anos ela desenha viagens com curadoria premium e é especialista em grupos exclusivos para mulheres, com saídas para Japão, Itália e França. No Marrocos, ela conduz o grupo do embarque ao retorno.</div></details>
+      <details><summary>Preciso de visto ou vacina?</summary><div class="a">Brasileiros não precisam de visto para turismo no Marrocos e não há vacina obrigatória. O passaporte deve ter validade mínima de 6 meses a partir da data de retorno e ao menos 2 páginas em branco.</div></details>
+      <details><summary>Vou sozinha. Como funciona o quarto?</summary><div class="a">Você recebe um formulário de perfil e encontramos a parceira de quarto mais compatível com você. Se preferir quarto individual, há suplemento single de 10x R$ 370,00.</div></details>
+      <details><summary>A passagem aérea está incluída no valor?</summary><div class="a">Sim. Por isso o valor do pacote é mais completo que o de um pacote só terrestre. Você não precisa comprar voo por fora. O pacote inclui os voos TAP Rio → Lisboa → Casablanca e Marrakech → Lisboa → Rio em classe econômica. Você escolhe entre a tarifa não reembolsável e a parcialmente reembolsável com marcação de assento.</div></details>
+      <details><summary>Qual o nível de esforço físico da viagem?</summary><div class="a">O grau de mobilidade é alto. Há caminhadas prolongadas, terrenos irregulares, subidas e escadas. Em alguns trechos a altitude pode causar desconforto passageiro.</div></details>
+      <details><summary>Qual a franquia de bagagem?</summary><div class="a"><ul><li>1 mala despachada de até 23 kg</li><li>1 mala de cabine de até 10 kg</li><li>1 item pessoal (bolsa pequena ou mochila)</li></ul></div></details>
+      <details><summary>Como funciona o pagamento?</summary><div class="a">Em até 10x sem juros no cartão. A parte terrestre tem 5% de desconto à vista. A taxa de embarque entra em 1x na primeira parcela.</div></details>
+      <details><summary>E se eu precisar cancelar?</summary><div class="a"><ul><li>Passagem aérea não reembolsável (multas da companhia)</li><li>Parte terrestre até 45 dias antes: 10% de taxas administrativas e eventuais multas de fornecedores</li><li>De 44 a 31 dias antes: 30% do valor total</li><li>De 30 a 16 dias antes: 50% do valor total</li><li>Menos de 15 dias: 100%</li></ul></div></details>
+      <details><summary>O roteiro pode mudar?</summary><div class="a">Saídas em grupo seguem o cronograma estabelecido. O operador local pode ajustar a ordem para melhor acomodar o grupo. Serviços cancelados por condições climáticas são reembolsados em 100%.</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- 9. FINAL -->
+<section class="final">
+  <img class="bg" src="https://images.unsplash.com/photo-1583856073081-d75a4b9ce95b?w=2000&q=80&auto=format&fit=crop" alt="">
+  <div class="wrap">
+    <span class="script">Se não agora, quando?</span>
+    <h2>Estou ansiosa para conhecer você e ter sua companhia nessa jornada.</h2>
+    <p>São as últimas <span class="vg">4</span> vagas do grupo exclusivo para mulheres, com embarque no Rio de Janeiro em março de 2027.</p>
+    <div class="slots" style="margin-bottom:30px">
+      <div class="row"><span><span class="filled">10</span> de 14 vagas preenchidas</span><b>Restam <span class="vg">4</span></b></div>
+      <div class="bar"><i class="slotbar2"></i></div>
+    </div>
+    <button class="btn" data-lead>Garantir minha vaga agora <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <img src="https://maniadeviagem.com.br/wp-content/uploads/2024/10/Mania_de_Viagem-branco-2-1024x540.png" alt="Mania de Viagem">
+    <span>Rio de Janeiro/RJ • CNPJ 08.935.656/0001-08 • Todos os direitos reservados à Mania de Viagem</span>
+    <a href="https://www.instagram.com/maniadeviagem/" target="_blank">@maniadeviagem</a>
+  </div>
+</footer>
+
+<a class="wa" href="#" data-lead aria-label="WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM12 0a12 12 0 0 0-10.3 18L0 24l6.2-1.6A12 12 0 1 0 12 0z"/></svg></a>
+
+<!-- MODAL LEAD -->
+<div class="modal" id="lead">
+  <div class="mbox">
+    <button class="x" data-close>✕</button>
+    <div class="mtop"><img src="https://images.unsplash.com/photo-1553522988-509e7645287d?w=1000&q=80&auto=format&fit=crop" alt=""><div class="left-chip"><span class="dotlive"></span><span>Últimas <span class="vg">4</span> vagas</span></div></div>
+    <form class="mbody" id="leadForm" novalidate>
+      <h3>Garanta sua vaga no Marrocos</h3>
+      <p class="sub">Restam só <span class="vg">4</span> vagas. Preencha rapidinho e a Suellen fala com você pelo WhatsApp.</p>
+      <div class="field"><label>Seu nome</label><input name="nome" placeholder="Como você gosta de ser chamada?"></div>
+      <div class="field"><label>WhatsApp com DDD</label><input name="tel" type="tel" placeholder="(21) 99999-9999"></div>
+      <div class="field"><label>Qual lugar do roteiro mais te encantou?</label><div class="places" id="places"></div></div>
+      <div class="field"><label>O embarque do grupo é no Rio de Janeiro (Galeão). Para você:</label>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="rio" value="Moro no Rio e embarco no Galeão">Moro no Rio e embarco no Galeão</label>
+          <label class="opt"><input type="radio" name="rio" value="Moro em outra cidade e consigo chegar ao Rio">Moro em outra cidade e consigo chegar ao Rio</label>
+          <label class="opt"><input type="radio" name="rio" value="Moro em outra cidade e preciso de ajuda com o trecho até o Rio">Moro em outra cidade e preciso de ajuda até o Rio</label>
+        </div>
+      </div>
+      <div class="field"><label>Você vai</label><select name="comp"><option>Sozinha e quero dividir quarto</option><option>Sozinha e prefiro quarto single</option><option>Com uma amiga ou familiar</option></select></div>
+      <div class="err" id="err">Preencha nome, WhatsApp, o lugar favorito e a opção de embarque.</div>
+      <button class="btn" type="submit">Quero garantir minha vaga <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <p class="fine">Seus dados são usados só para o contato sobre este grupo.</p>
+    </form>
+  </div>
+</div>
+
+<!-- MODAL DIA -->
+<div class="modal dm" id="dayModal">
+  <div class="mbox">
+    <button class="x" data-close>✕</button>
+    <div class="mtop"><img id="dmImg" src="" alt=""></div>
+    <div class="mbody">
+      <span class="kicker" id="dmDay"></span>
+      <h3 id="dmTitle"></h3>
+      <p id="dmText"></p>
+      <div class="meals" id="dmMeals"></div>
+      <button class="btn" id="dmCta">Quero viver esse dia <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+  </div>
+</div>
+
+<script>
+// Troque aqui o número de vagas restantes. A página inteira se atualiza.
+const VAGAS_RESTANTES = 4, VAGAS_TOTAL = 14;
+document.querySelectorAll('.vg').forEach(e=>e.textContent=VAGAS_RESTANTES);
+document.querySelectorAll('.filled').forEach(e=>e.textContent=VAGAS_TOTAL-VAGAS_RESTANTES);
+const pct=((VAGAS_TOTAL-VAGAS_RESTANTES)/VAGAS_TOTAL*100)+'%';
+setTimeout(()=>document.querySelectorAll('#slotbar,.slotbar2').forEach(b=>b.style.width=pct),400);
+
+const U=id=>`https://images.unsplash.com/${id}?w=900&q=80&auto=format&fit=crop`;
+const DAYS=[
+ {d:1,date:"05/03 • Sexta",t:"Casablanca: chegada e Rick's Café",img:U("photo-1699210260021-eac11ba4ff86"),x:"Chegada ao Aeroporto Mohammed V, em Casablanca, a maior cidade do Marrocos. Recepção e traslado ao hotel com motorista local. Almoço incluso. Tarde livre para descanso ou passeio pela Corniche e pelo Morocco Mall, que abriga o Aqua Dream, maior aquário do país. À noite, jantar de boas-vindas no tradicional Rick's Café, inspirado no clássico filme Casablanca (1942). Hospedagem no Kenzi Basma Hotel.",m:"Almoço e jantar"},
+ {d:2,date:"06/03 • Sábado",t:"Casablanca → Rabat → Fes",img:U("photo-1737921650058-200b00360ada"),x:"Parada na Mesquita Hassan II (vista externa) e passagem pela Corniche. Seguimos para Rabat, capital do Marrocos e Patrimônio Mundial da UNESCO: visita externa ao Palácio Real, Kasbah dos Oudayas, Mausoléu de Mohammed V e Torre Hassan. Almoço incluso. Continuação até Fes, a mais antiga das cidades imperiais. Hospedagem no Riad Salam Fes.",m:"Café da manhã e almoço"},
+ {d:3,date:"07/03 • Domingo",t:"Fes: medina milenar e história",img:U("photo-1719084198651-5ac167cb3e6e"),x:"Dia dedicado a Fes El Bali (UNESCO), uma das maiores áreas urbanas exclusivamente pedestres do mundo. Visita à Bab Bou Jeloud, Curtidoria Chouara, madraças Attarine ou Bou Inania e à Universidade Al-Qarawiyyin, fundada em 859. Almoço incluso. Seguimos para Fes el-Jdid (Palácio Real e bairro judeu Mellah) e parada panorâmica em Borj Sud.",m:"Café da manhã e almoço"},
+ {d:4,date:"08/03 • Segunda",t:"Fes → Atlas Médio → Saara",img:U("photo-1662009867642-933d25d401fe"),x:"Trajeto cênico pelo Atlas Médio, passando por Ifrane, a 'Suíça do Marrocos', e pela Floresta de Cedros, habitat dos macacos-bérberes. Almoço incluso em Midelt. Seguimos pelo Vale do Ziz até Erfoud. Transferência em 4x4 pelas dunas douradas de Erg Chebbi até o Yakout Merzouga Luxury Camp, com jantar e noite sob as estrelas.",m:"Café da manhã, almoço e jantar"},
+ {d:5,date:"09/03 • Terça",t:"Merzouga → Todra → Ouarzazate",img:U("photo-1553523291-8bac4d75344d"),x:"Café da manhã cedo com a chance de ver o nascer do sol nas dunas. Retorno em 4x4 até Erfoud rumo a Ouarzazate, passando pelo palmeiral de Skoura (Vale das Mil Kasbahs) e Kelaa El Mgouna (Festa das Rosas). Passagem pelo Vale do Dades e pelas impressionantes Gargantas de Todra, com paredões de 300 m. Jantar e hospedagem no RS Karam Palace.",m:"Café da manhã e jantar"},
+ {d:6,date:"10/03 • Quarta",t:"Aït Ben Haddou → Marrakech",img:U("photo-1553522988-509e7645287d"),x:"Partida rumo à lendária Aït Ben Haddou (UNESCO), cenário de grandes produções de Hollywood. Após almoço tradicional incluso, seguimos 185 km pelo Alto Atlas através do icônico Passo de Tizi n'Tichka, a 2.260 m de altitude. Chegada à vibrante Cidade Vermelha no fim da tarde. Hospedagem no Dellarosa Hotel Suites & Spa.",m:"Café da manhã e almoço"},
+ {d:7,date:"11/03 • Quinta",t:"Marrakech: souks e Jemaa el-Fnaa",img:U("photo-1583856073081-d75a4b9ce95b"),x:"Roteiro guiado pela Medina, Mesquita Koutoubia (minarete de 70 m) e Palácio da Bahia (século XIX). Após almoço tradicional incluso, caminhada até a lendária Praça Jemaa el-Fnaa (Patrimônio Imaterial da UNESCO) e encerramento entre as cores e aromas dos souks.",m:"Café da manhã e almoço"},
+ {d:8,date:"12/03 • Sexta",t:"Museu YSL e jantar de despedida",img:U("photo-1729456229097-e60798212180"),x:"Manhã livre para compras. À tarde, visita ao Museu Yves Saint Laurent, que celebra a relação do estilista com Marrakech desde 1964. Tarde livre para explorar os souks ou saborear um chá de menta. À noite, jantar de despedida com show para encerrar em grande estilo.",m:"Café da manhã e jantar com show"},
+ {d:9,date:"13/03 • Sábado",t:"Marrakech: retorno ao Brasil",img:U("photo-1624804821465-5c7c80f99bd1"),x:"Café da manhã no hotel. Tempo livre conforme o horário do voo até o traslado privativo ao Aeroporto Marrakech Menara (RAK) para o voo de volta ao Rio de Janeiro.",m:"Café da manhã"}
+];
+
+const INC=[["Passagem aérea TAP saindo do Rio",1],["Sala VIP no Galeão",1],["Condução da especialista Suellen Ribeiro",1],["Seguro viagem 250 mil € (até 65 anos)",1],["Hotéis de luxo selecionados"],["Noite em acampamento de luxo no Saara"],["Transfers privativos do início ao fim"],["Tours diários com guia em português"],["Café da manhã todos os dias"],["6 almoços + 2 jantares"],["Jantar de boas-vindas no Rick's Café"],["Jantar de despedida com show"],["Gorjetas e taxas de turismo"],["Kit de viagem Mania de Viagem"]];
+const ck='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>';
+document.getElementById('checks').innerHTML=INC.map(([t,h])=>`<li class="${h?'hl':''}">${ck}${t}</li>`).join('');
+
+// carrossel infinito com avanço automático
+const rail=document.getElementById('rail'),N=DAYS.length;
+const card=o=>`<article class="card" data-i="${o.d-1}"><div class="im"><img src="${o.img}" alt="" loading="lazy"><div class="ic"><div style="text-align:center"><small>DIA</small><b>${String(o.d).padStart(2,'0')}</b></div></div></div><div class="body"><div class="date">${o.date}</div><h3>${o.t}</h3><p>${o.x}</p></div><div class="foot"><span>🍽 ${o.m}</span><span class="lnk">Ver dia</span></div></article>`;
+rail.innerHTML=DAYS.map(card).join('').repeat(3);
+const dots=document.getElementById('dots');
+dots.innerHTML=DAYS.map((_,i)=>`<i data-k="${i}"></i>`).join('');
+const step=()=>{const c=rail.children;return c[1].offsetLeft-c[0].offsetLeft};
+const setW=()=>step()*N;
+function jumpTo(k,smooth=true){rail.scrollTo({left:setW()+k*step(),behavior:smooth?'smooth':'auto'})}
+requestAnimationFrame(()=>jumpTo(0,false));
+const idx=()=>((Math.round(rail.scrollLeft/step())%N)+N)%N;
+let tS;
+rail.addEventListener('scroll',()=>{
+  [...dots.children].forEach((d,i)=>d.classList.toggle('on',i===idx()));
+  clearTimeout(tS);tS=setTimeout(()=>{const w=setW();if(rail.scrollLeft<w*.5||rail.scrollLeft>w*1.5)rail.scrollTo({left:w+idx()*step(),behavior:'auto'})},140);
+});
+const go=d=>rail.scrollBy({left:d*step(),behavior:'smooth'});
+let auto=setInterval(()=>go(1),3500),resume;
+function pause(){clearInterval(auto);clearTimeout(resume);resume=setTimeout(()=>{clearInterval(auto);auto=setInterval(()=>go(1),3500)},7000)}
+document.getElementById('next').onclick=()=>{go(1);pause()};
+document.getElementById('prev').onclick=()=>{go(-1);pause()};
+dots.addEventListener('click',e=>{if(e.target.dataset.k){jumpTo(+e.target.dataset.k);pause()}});
+rail.addEventListener('pointerdown',pause);rail.addEventListener('mouseenter',()=>{clearInterval(auto);clearTimeout(resume)});rail.addEventListener('mouseleave',pause);rail.addEventListener('touchstart',pause,{passive:true});
+
+const PLACES=[["Rick's Café em Casablanca",0,"Casablanca"],["Medina de Fes",2,"Fes"],["Noite no deserto do Saara",3,"Saara"],["Aït Ben Haddou",5,"Aït Ben Haddou"],["Praça Jemaa el-Fnaa em Marrakech",6,"Marrakech"],["Jardim Majorelle e Museu YSL",7,"Majorelle"]];
+document.getElementById('places').innerHTML=PLACES.map(([v,d,s])=>`<label class="place"><input type="radio" name="lugar" value="${v}"><img src="${DAYS[d].img.replace('w=900','w=300')}" alt=""><span>${s}</span></label>`).join('');
+const dayToPlace=[0,0,1,2,2,3,4,5,4];
+
+const lead=document.getElementById('lead'),dm=document.getElementById('dayModal'),mnav=document.getElementById('mnav');
+function openLead(p){dm.classList.remove('open');mnav.classList.remove('open');lead.classList.add('open');if(p!=null){const r=document.querySelectorAll('input[name=lugar]')[p];if(r)r.checked=true}}
+document.querySelectorAll('[data-lead]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();openLead()}));
+document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>b.closest('.modal').classList.remove('open')));
+document.querySelectorAll('.modal').forEach(m=>m.addEventListener('click',e=>{if(e.target===m)m.classList.remove('open')}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.modal.open').forEach(m=>m.classList.remove('open'))});
+let cur=0;
+rail.addEventListener('click',e=>{const c=e.target.closest('.card');if(!c)return;cur=+c.dataset.i;const o=DAYS[cur];
+  dmImg.src=o.img.replace('w=900','w=1300');dmDay.textContent='Dia '+o.d+' • '+o.date;dmTitle.textContent=o.t;dmText.textContent=o.x;dmMeals.textContent='Refeições inclusas: '+o.m;dm.classList.add('open');pause()});
+document.getElementById('dmCta').onclick=()=>openLead(dayToPlace[cur]);
+
+const PHONE='5521998825449';
+document.getElementById('leadForm').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);
+  const nome=(f.get('nome')||'').trim(),tel=(f.get('tel')||'').trim(),lugar=f.get('lugar'),rio=f.get('rio');
+  const err=document.getElementById('err');
+  if(!nome||tel.replace(/\D/g,'').length<10||!lugar||!rio){err.style.display='block';return}
+  err.style.display='none';
+  const msg=`Olá, Suellen! Sou a ${nome} e quero garantir uma das últimas vagas do Grupo Mulheres no Marrocos 2027.\n\n• O que mais me encantou: ${lugar}\n• Embarque: ${rio}\n• Vou: ${f.get('comp')}\n• Meu WhatsApp: ${tel}`;
+  window.open(`https://api.whatsapp.com/send?phone=${PHONE}&text=${encodeURIComponent(msg)}`,'_blank');lead.classList.remove('open');e.target.reset()});
+
+const hdr=document.getElementById('hdr');
+const onS=()=>hdr.classList.toggle('solid',scrollY>innerHeight*.6||mnav.classList.contains('open'));
+addEventListener('scroll',onS);onS();
+document.getElementById('burger').onclick=()=>{mnav.classList.toggle('open');onS()};
+mnav.querySelectorAll('a').forEach(a=>a.onclick=()=>{mnav.classList.remove('open');onS()});
+
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
