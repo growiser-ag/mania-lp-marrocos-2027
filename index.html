@@ -225,6 +225,14 @@ details[open] summary:after{transform:rotate(-135deg);margin-top:10px}
 details .a{padding:0 0 24px;color:var(--muted);font-size:.97rem;max-width:640px}
 details .a ul{margin:6px 0 0 18px}
 
+/* comunidade */
+.community{padding:0 0 110px;background:var(--soft)}
+.cbox{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;background:#fff;border-radius:22px;padding:32px 36px;border:1px solid var(--line)}
+.cic{width:64px;height:64px;border-radius:18px;background:#25D366;display:grid;place-items:center}
+.ctx h3{font-size:clamp(1.25rem,2.4vw,1.6rem);margin-bottom:8px}
+.ctx p{color:var(--muted)}
+.cbox .btn{background:#1FA855}
+.cbox .btn:hover{background:#178A45}
 /* final */
 .final{position:relative;color:#fff;padding:150px 0 120px;background:#0d0907;overflow:hidden}
 .final .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
@@ -304,6 +312,8 @@ footer img{height:38px}
   .stats b{font-size:1.15rem}
   .roommate{flex-direction:column;align-items:flex-start;padding:28px}
   .strip{font-size:.78rem}
+  .cbox{grid-template-columns:1fr;padding:26px;gap:18px}
+  .community{padding-bottom:84px}
 }
 </style>
 </head>
@@ -345,15 +355,12 @@ footer img{height:38px}
   <div class="wrap">
     <span class="pill"><span class="dotlive"></span><span>Últimas <span class="vg">4</span> vagas • 04 a 13 de março de 2027</span></span>
     <h1>Grupo Mulheres no Marrocos <span class="script">2027</span></h1>
-    <p>Hotéis de luxo, uma noite inesquecível em acampamento de luxo no Saara e uma especialista com 26 anos de experiência em viagens conduzindo o grupo do embarque ao retorno.</p>
+    <p>Hotéis 4 estrelas, uma noite inesquecível em acampamento de luxo no Saara e uma especialista com 26 anos de experiência em viagens conduzindo o grupo do embarque ao retorno.</p>
     <div class="riochip">
       <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#FFB48C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
       <div><b>Aéreo incluso, saindo do Rio de Janeiro (Galeão)</b>Voo TAP já está no valor do pacote. Embarque em grupo com a especialista Suellen Ribeiro e sala VIP.</div>
     </div>
-    <div class="slots">
-      <div class="row"><span><span class="filled">10</span> de 14 vagas preenchidas</span><b>Restam <span class="vg">4</span></b></div>
-      <div class="bar"><i id="slotbar"></i></div>
-    </div>
+    <div class="left-chip" style="background:rgba(255,255,255,.14);color:#FFB48C;margin-bottom:26px"><span class="dotlive"></span><span>Restam só <span class="vg">4</span> vagas</span></div><br>
     <button class="btn" data-lead>Garantir minha vaga agora <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
     <div class="hero-facts">
       <div><small>Saída</small>Rio de Janeiro</div>
@@ -393,7 +400,7 @@ footer img{height:38px}
       <span class="kicker">Grupos exclusivos para mulheres</span>
       <h2>Descubra o Marrocos com segurança, conforto e companhia</h2>
       <p>Muitas mulheres se sentem inseguras ao planejar uma viagem internacional ou ao pensar em viajar sozinhas. Na Mania de Viagem, criamos grupos exclusivos para quem quer viver experiências transformadoras num ambiente seguro, leve e acolhedor. Você viaja em grupo, com guia local em português, transfers privativos e a Suellen Ribeiro, especialista com 26 anos de experiência em viagens, conduzindo o grupo do embarque ao retorno.</p>
-      <p>Esta jornada une a modernidade de Casablanca, a história de Rabat, o labirinto místico de Fes, uma noite mágica no deserto e a vibração de Marrakech. Não repetimos roteiro. O grupo tem 14 vagas e restam só <span class="vg">4</span>.</p>
+      <p>Esta jornada une a modernidade de Casablanca, a história de Rabat, o labirinto místico de Fes, uma noite mágica no deserto e a vibração de Marrakech. Não repetimos roteiro e restam só <span class="vg">4</span> vagas.</p>
       <a class="lnk" data-lead>Tirar dúvida com a equipe</a>
     </div>
     <div class="mosaic rv">
@@ -408,7 +415,7 @@ footer img{height:38px}
       <div>
         <span class="kicker">Quem conduz o grupo</span>
         <h3>Suellen Ribeiro, especialista em viagens em grupo para mulheres</h3>
-        <p>Há 26 anos a Suellen desenha viagens com curadoria premium e personalizada. Ela já levou grupos de mulheres para Japão, Itália e França. No Marrocos, é ela quem acompanha o grupo do embarque no Rio ao retorno e resolve qualquer imprevisto no caminho.</p>
+        <p>Há 26 anos a Suellen desenha viagens com curadoria premium e personalizada. Ela já levou grupos de mulheres para Peru, África do Sul, Sudeste Asiático e Japão. No Marrocos, é ela quem acompanha o grupo do embarque no Rio ao retorno e resolve qualquer imprevisto no caminho.</p>
         <div class="stats">
           <div><b>26 anos</b><span>desenhando viagens</span></div>
           <div><b>22 mil+</b><span>acompanham no Instagram</span></div>
@@ -432,12 +439,12 @@ footer img{height:38px}
       <div class="trow th"><div></div><div>Mania de Viagem</div><div>Por conta própria</div></div>
       <div class="trow"><div>Segurança</div><div>Grupo, guia local e especialista sempre por perto</div><div>Sozinha em um país desconhecido</div></div>
       <div class="trow"><div>Quem conduz</div><div>Especialista com 26 anos de experiência</div><div>Imprevistos resolvidos sozinha</div></div>
-      <div class="trow"><div>Hospedagem</div><div>Hotéis de luxo e acampamento no Saara</div><div>Pesquisa e risco na escolha</div></div>
+      <div class="trow"><div>Hospedagem</div><div>Hotéis 4 estrelas e acampamento de luxo no Saara</div><div>Pesquisa e risco na escolha</div></div>
       <div class="trow"><div>Quarto</div><div>Formulário de compatibilidade</div><div>Pagar single caro</div></div>
       <div class="trow"><div>Deslocamentos</div><div>Transfers e tours privativos</div><div>Negociar transporte local</div></div>
       <div class="trow"><div>Passagem aérea</div><div>Inclusa, saindo do Rio</div><div>Comprada por fora, no câmbio do dia</div></div>
       <div class="trow"><div>Seguro e sala VIP</div><div>Inclusos no pacote</div><div>Custos extras à parte</div></div>
-      <div class="trow"><div>Companhia</div><div>Grupo de 14 mulheres</div><div>Viajar sem companhia</div></div>
+      <div class="trow"><div>Companhia</div><div>Grupo exclusivo de mulheres</div><div>Viajar sem companhia</div></div>
     </div>
   </div>
 </section>
@@ -461,15 +468,15 @@ footer img{height:38px}
 <section id="hospedagens">
   <div class="wrap">
     <div class="rv" style="max-width:680px">
-      <span class="kicker">Hospedagens de luxo</span>
-      <h2>Hotéis de luxo para descansar depois de cada dia</h2>
+      <span class="kicker">Hospedagens selecionadas</span>
+      <h2>Hotéis 4 estrelas para descansar depois de cada dia</h2>
     </div>
     <div class="hlist">
       <div class="hotel rv"><div class="ph"><img src="https://images.unsplash.com/photo-1697666326566-a405766d995f?w=1300&q=80&auto=format&fit=crop" alt="Acampamento de luxo"><div class="tag"><b>Erg Chebbi</b>Merzouga</div></div><div><small>Merzouga • Saara</small><h3>Yakout Merzouga Luxury Camp</h3><span class="badge">Experiência única</span><p>Tendas de luxo entre as dunas de Erg Chebbi, com cama confortável, banheiro privativo e céu estrelado.</p><a class="lnk" target="_blank" href="https://www.google.com/maps/search/Yakout+Merzouga+Luxury+Camp">Ver no Maps</a></div></div>
       <div class="hotel rv"><div class="ph"><img src="https://s3.sa-east-1.amazonaws.com/ideiasdeviagem/cmst1o7wb0007g60am1of1lrv/photos/cmst1o2iu00000aje3e4vd3mo.jpeg.small.jpg" alt="Dellarosa"></div><div><small>Marrakech</small><h3>Dellarosa Hotel Suites &amp; Spa</h3><span class="badge">Boutique • Piscina • Spa</span><p>Decoração marroquina contemporânea, piscina, spa e ambiente intimista na Cidade Vermelha.</p><a class="lnk" target="_blank" href="https://www.google.com/maps/search/Dellarosa+Hotel+Suites+Spa+Marrakech">Ver no Maps</a></div></div>
       <div class="hotel rv"><div class="ph"><img src="https://s3.sa-east-1.amazonaws.com/ideiasdeviagem/cmrjpaz1n0014jh0ajtsymt2b/photos/cmrjp9lj4000109kq8tud3642.jpg.small.jpg" alt="Riad Salam Fes"></div><div><small>Fes</small><h3>Riad Salam Fes</h3><span class="badge">Riad tradicional</span><p>Riad marroquino em torno de pátio interno, com decoração artesanal digna dos antigos palácios.</p><a class="lnk" target="_blank" href="https://www.google.com/maps/search/Riad+Salam+Fes">Ver no Maps</a></div></div>
-      <div class="hotel rv"><div class="ph"><img src="https://s3.sa-east-1.amazonaws.com/ideiasdeviagem/_google/photos/ChIJHU5syZrSpw0RYiA-hakvDC4/cm7dl0kpa000q03lkd2cfemf8.jpg.small.jpg" alt="Kenzi Basma"></div><div><small>Casablanca</small><h3>Kenzi Basma Hotel</h3><span class="badge">Hotel de luxo</span><p>Bem localizado, com piscina, restaurante e academia para uma primeira noite de conforto.</p><a class="lnk" target="_blank" href="https://www.google.com/maps/search/Kenzi+Basma+Hotel+Casablanca">Ver no Maps</a></div></div>
-      <div class="hotel rv"><div class="ph"><img src="https://s3.sa-east-1.amazonaws.com/ideiasdeviagem/_google/photos/ChIJt95J9eM7lw0RN4DEn6MFt2g/cmst1gyh400020ahydhs7a3aj.jpg.small.jpg" alt="RS Karam Palace"></div><div><small>Ouarzazate</small><h3>RS Karam Palace</h3><span class="badge">Hotel de luxo</span><p>Conforto com vista para as montanhas do Atlas, na porta de entrada do deserto.</p><a class="lnk" target="_blank" href="https://www.google.com/maps/search/RS+Karam+Palace+Ouarzazate">Ver no Maps</a></div></div>
+      <div class="hotel rv"><div class="ph"><img src="https://s3.sa-east-1.amazonaws.com/ideiasdeviagem/_google/photos/ChIJHU5syZrSpw0RYiA-hakvDC4/cm7dl0kpa000q03lkd2cfemf8.jpg.small.jpg" alt="Kenzi Basma"></div><div><small>Casablanca</small><h3>Kenzi Basma Hotel</h3><span class="badge">4 estrelas</span><p>Bem localizado, com piscina, restaurante e academia para uma primeira noite de conforto.</p><a class="lnk" target="_blank" href="https://www.google.com/maps/search/Kenzi+Basma+Hotel+Casablanca">Ver no Maps</a></div></div>
+      <div class="hotel rv"><div class="ph"><img src="https://s3.sa-east-1.amazonaws.com/ideiasdeviagem/_google/photos/ChIJt95J9eM7lw0RN4DEn6MFt2g/cmst1gyh400020ahydhs7a3aj.jpg.small.jpg" alt="RS Karam Palace"></div><div><small>Ouarzazate</small><h3>RS Karam Palace</h3><span class="badge">4 estrelas</span><p>Conforto com vista para as montanhas do Atlas, na porta de entrada do deserto.</p><a class="lnk" target="_blank" href="https://www.google.com/maps/search/RS+Karam+Palace+Ouarzazate">Ver no Maps</a></div></div>
     </div>
     <div class="roommate rv">
       <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.6" stroke-linecap="round"><circle cx="9" cy="8" r="3.2"/><circle cx="16.5" cy="9" r="2.6"/><path d="M3 19c.6-3.2 3-5 6-5s5.4 1.8 6 5M14.5 14.2c.6-.2 1.3-.3 2-.3 2.4 0 4.2 1.5 4.6 4.1"/></svg></div>
@@ -498,23 +505,22 @@ footer img{height:38px}
         <div class="fl"><b>Lisboa → Casablanca</b><span class="tm">08:30</span><small>TP 1436 • 05/03</small><small style="text-align:right">2h30</small></div>
         <div class="fl"><b>Marrakech → Lisboa</b><span class="tm">18:10</span><small>TP 1455 • 13/03</small><small style="text-align:right">0h45</small></div>
         <div class="fl rio"><b>Lisboa → Rio (GIG)</b><span class="tm">23:20</span><small>TP 75 • 13/03 • Chegada 06:30</small><small style="text-align:right">10h10</small></div>
-        <div class="vip">✈ O grupo se encontra na sala VIP do Galeão e embarca junto com a Suellen, que conduz o grupo.</div>
+        <div class="vip">✈ O grupo se encontra no check-in do Galeão e embarca junto com a Suellen, que conduz o grupo.</div>
       </div>
     </div>
     <div class="price rv" id="valores">
       <div class="l">
         <small>✈ Aéreo incluso • Pacote completo saindo do Rio</small>
-        <div class="val">10x R$ 2.861<span>,71</span></div>
+        <div class="val">10x R$ 2.469<span>,00</span></div>
         <p>Sem juros no cartão, por pessoa em apartamento duplo. O valor já inclui a passagem aérea TAP ida e volta pelo Rio. Você não compra voo por fora.</p>
         <div class="urg"><span class="dotlive"></span><span>Últimas <span class="vg">4</span> vagas. Garanta a sua antes que o grupo feche.</span></div>
         <button class="btn white" data-lead>Garantir minha vaga agora <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       </div>
       <div class="r">
-        <div class="pr"><div>Parte terrestre<em>Apto duplo • 5% de desconto à vista</em></div><b>10x R$ 2.197,00</b></div>
-        <div class="pr"><div>Passagem aérea TAP (inclusa)<em>Rio → Casablanca • Marrakech → Rio</em></div><b>10x R$ 664,71</b></div>
-        <div class="pr"><div>Upgrade aéreo<em>Parcialmente reembolsável, com assento</em></div><b>10x R$ 780,41</b></div>
-        <div class="pr"><div>Suplemento quarto single</div><b>10x R$ 370,00</b></div>
-        <div class="pr"><div>Taxa de embarque<em>Na primeira parcela</em></div><b>R$ 887,22</b></div>
+        <div class="pr"><div>Parte terrestre<em>Apto duplo • 5% de desconto à vista</em></div><b>10x R$ 1.790,00</b></div>
+        <div class="pr"><div>Passagem aérea TAP (inclusa)<em>Rio → Casablanca • Marrakech → Rio</em></div><b>10x R$ 679,00</b></div>
+                <div class="pr"><div>Suplemento quarto single</div><b>10x R$ 370,00</b></div>
+        <div class="pr"><div>Taxa de embarque<em>Na primeira parcela</em></div><b>R$ 870,00</b></div>
         <p class="note">Aéreo cotado em dólar, convertido no câmbio do dia e sujeito a disponibilidade.</p>
       </div>
     </div>
@@ -534,15 +540,30 @@ footer img{height:38px}
       <details open><summary>Moro fora do Rio de Janeiro. Posso participar?</summary><div class="a">Pode sim. O grupo embarca junto no Galeão (GIG) em 04/03/2027, então você precisa chegar ao Rio antes do voo. Nossa equipe ajuda a encaixar o trecho da sua cidade até o Rio com folga de horário.</div></details>
       <details><summary>Ainda dá tempo de entrar no grupo?</summary><div class="a">Restam só <span class="vg">4</span> vagas. A reserva é confirmada por ordem de fechamento, então quem garante primeiro entra no grupo.</div></details>
       <details><summary>É seguro viajar para o Marrocos em grupo de mulheres?</summary><div class="a">O grupo viaja junto o tempo todo, com guia local em português, transfers e tours privativos do primeiro ao último dia e a Suellen Ribeiro, especialista com 26 anos de experiência em viagens, conduzindo o grupo desde o embarque no Rio. Você nunca precisa se deslocar sozinha.</div></details>
-      <details><summary>Quem é a Suellen e por que viajar com ela?</summary><div class="a">A Suellen Ribeiro está à frente da Mania de Viagem. Há 26 anos ela desenha viagens com curadoria premium e é especialista em grupos exclusivos para mulheres, com saídas para Japão, Itália e França. No Marrocos, ela conduz o grupo do embarque ao retorno.</div></details>
+      <details><summary>Quem é a Suellen e por que viajar com ela?</summary><div class="a">A Suellen Ribeiro está à frente da Mania de Viagem. Há 26 anos ela desenha viagens com curadoria premium e é especialista em grupos exclusivos para mulheres, com grupos já realizados para Peru, África do Sul, Sudeste Asiático e Japão. No Marrocos, ela conduz o grupo do embarque ao retorno.</div></details>
       <details><summary>Preciso de visto ou vacina?</summary><div class="a">Brasileiros não precisam de visto para turismo no Marrocos e não há vacina obrigatória. O passaporte deve ter validade mínima de 6 meses a partir da data de retorno e ao menos 2 páginas em branco.</div></details>
       <details><summary>Vou sozinha. Como funciona o quarto?</summary><div class="a">Você recebe um formulário de perfil e encontramos a parceira de quarto mais compatível com você. Se preferir quarto individual, há suplemento single de 10x R$ 370,00.</div></details>
-      <details><summary>A passagem aérea está incluída no valor?</summary><div class="a">Sim. Por isso o valor do pacote é mais completo que o de um pacote só terrestre. Você não precisa comprar voo por fora. O pacote inclui os voos TAP Rio → Lisboa → Casablanca e Marrakech → Lisboa → Rio em classe econômica. Você escolhe entre a tarifa não reembolsável e a parcialmente reembolsável com marcação de assento.</div></details>
-      <details><summary>Qual o nível de esforço físico da viagem?</summary><div class="a">O grau de mobilidade é alto. Há caminhadas prolongadas, terrenos irregulares, subidas e escadas. Em alguns trechos a altitude pode causar desconforto passageiro.</div></details>
+      <details><summary>A passagem aérea está incluída no valor?</summary><div class="a">Sim. Por isso o valor do pacote é mais completo que o de um pacote só terrestre. Você não precisa comprar voo por fora. O pacote inclui os voos TAP Rio → Lisboa → Casablanca e Marrakech → Lisboa → Rio em classe econômica.</div></details>
+      <details><summary>Qual o nível de esforço físico da viagem?</summary><div class="a">O grau de mobilidade é moderado. Há caminhadas prolongadas, terrenos irregulares, subidas e escadas.</div></details>
       <details><summary>Qual a franquia de bagagem?</summary><div class="a"><ul><li>1 mala despachada de até 23 kg</li><li>1 mala de cabine de até 10 kg</li><li>1 item pessoal (bolsa pequena ou mochila)</li></ul></div></details>
       <details><summary>Como funciona o pagamento?</summary><div class="a">Em até 10x sem juros no cartão. A parte terrestre tem 5% de desconto à vista. A taxa de embarque entra em 1x na primeira parcela.</div></details>
       <details><summary>E se eu precisar cancelar?</summary><div class="a"><ul><li>Passagem aérea não reembolsável (multas da companhia)</li><li>Parte terrestre até 45 dias antes: 10% de taxas administrativas e eventuais multas de fornecedores</li><li>De 44 a 31 dias antes: 30% do valor total</li><li>De 30 a 16 dias antes: 50% do valor total</li><li>Menos de 15 dias: 100%</li></ul></div></details>
       <details><summary>O roteiro pode mudar?</summary><div class="a">Saídas em grupo seguem o cronograma estabelecido. O operador local pode ajustar a ordem para melhor acomodar o grupo. Serviços cancelados por condições climáticas são reembolsados em 100%.</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- 8b. GRUPO WHATSAPP -->
+<section class="community">
+  <div class="wrap">
+    <div class="cbox rv">
+      <div class="cic"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM12 0a12 12 0 0 0-10.3 18L0 24l6.2-1.6A12 12 0 1 0 12 0z"/></svg></div>
+      <div class="ctx">
+        <span class="kicker">Grupo de WhatsApp Mania de Viagem</span>
+        <h3>Entre no nosso grupo e receba os próximos roteiros em primeira mão</h3>
+        <p>Novos grupos, datas e vagas chegam primeiro para quem está na comunidade.</p>
+      </div>
+      <a class="btn" href="https://chat.whatsapp.com/LSnjydJaNE0BxY6H56ppME" target="_blank" rel="noopener">Entrar no grupo <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
   </div>
 </section>
@@ -554,10 +575,6 @@ footer img{height:38px}
     <span class="script">Se não agora, quando?</span>
     <h2>Estou ansiosa para conhecer você e ter sua companhia nessa jornada.</h2>
     <p>São as últimas <span class="vg">4</span> vagas do grupo exclusivo para mulheres, com embarque no Rio de Janeiro em março de 2027.</p>
-    <div class="slots" style="margin-bottom:30px">
-      <div class="row"><span><span class="filled">10</span> de 14 vagas preenchidas</span><b>Restam <span class="vg">4</span></b></div>
-      <div class="bar"><i class="slotbar2"></i></div>
-    </div>
     <button class="btn" data-lead>Garantir minha vaga agora <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
   </div>
 </section>
@@ -614,11 +631,8 @@ footer img{height:38px}
 
 <script>
 // Troque aqui o número de vagas restantes. A página inteira se atualiza.
-const VAGAS_RESTANTES = 4, VAGAS_TOTAL = 14;
+const VAGAS_RESTANTES = 4;
 document.querySelectorAll('.vg').forEach(e=>e.textContent=VAGAS_RESTANTES);
-document.querySelectorAll('.filled').forEach(e=>e.textContent=VAGAS_TOTAL-VAGAS_RESTANTES);
-const pct=((VAGAS_TOTAL-VAGAS_RESTANTES)/VAGAS_TOTAL*100)+'%';
-setTimeout(()=>document.querySelectorAll('#slotbar,.slotbar2').forEach(b=>b.style.width=pct),400);
 
 const U=id=>`https://images.unsplash.com/${id}?w=900&q=80&auto=format&fit=crop`;
 const DAYS=[
@@ -633,7 +647,7 @@ const DAYS=[
  {d:9,date:"13/03 • Sábado",t:"Marrakech: retorno ao Brasil",img:U("photo-1624804821465-5c7c80f99bd1"),x:"Café da manhã no hotel. Tempo livre conforme o horário do voo até o traslado privativo ao Aeroporto Marrakech Menara (RAK) para o voo de volta ao Rio de Janeiro.",m:"Café da manhã"}
 ];
 
-const INC=[["Passagem aérea TAP saindo do Rio",1],["Sala VIP no Galeão",1],["Condução da especialista Suellen Ribeiro",1],["Seguro viagem 250 mil € (até 65 anos)",1],["Hotéis de luxo selecionados"],["Noite em acampamento de luxo no Saara"],["Transfers privativos do início ao fim"],["Tours diários com guia em português"],["Café da manhã todos os dias"],["6 almoços + 2 jantares"],["Jantar de boas-vindas no Rick's Café"],["Jantar de despedida com show"],["Gorjetas e taxas de turismo"],["Kit de viagem Mania de Viagem"]];
+const INC=[["Passagem aérea TAP saindo do Rio",1],["Sala VIP no Galeão",1],["Condução da especialista Suellen Ribeiro",1],["Seguro viagem 250 mil €",1],["Hotéis 4 estrelas selecionados"],["Noite em acampamento de luxo no Saara"],["Transfers privativos do início ao fim"],["Tours diários com guia em português"],["Café da manhã todos os dias"],["6 almoços + 2 jantares"],["Jantar de boas-vindas no Rick's Café"],["Jantar de despedida com show"],["Gorjetas e taxas de turismo"],["Kit de viagem Mania de Viagem"]];
 const ck='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>';
 document.getElementById('checks').innerHTML=INC.map(([t,h])=>`<li class="${h?'hl':''}">${ck}${t}</li>`).join('');
 
