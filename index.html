@@ -131,16 +131,18 @@ header.solid .burger i{background:var(--ink)}
 .head{text-align:center;max-width:620px;margin:0 auto 44px}
 .head h2{margin-bottom:14px}
 .head p{color:var(--muted)}
-.table{max-width:860px;margin:0 auto;background:#fff;border-radius:20px;overflow:hidden}
-.trow{display:grid;grid-template-columns:1.4fr 1fr 1fr;border-bottom:1px solid var(--line)}
+.table{max-width:1080px;margin:0 auto;background:#fff;border-radius:20px;overflow:hidden}
+.trow{display:grid;grid-template-columns:1.1fr 1.15fr 1fr 1fr;border-bottom:1px solid var(--line)}
 .trow:last-child{border-bottom:0}
-.trow>div{padding:22px 20px;display:flex;align-items:center;font-size:.95rem}
+.trow>div{padding:20px 18px;display:flex;align-items:center;font-size:.93rem}
 .trow>div:first-child{font-weight:600;color:var(--ink)}
-.trow>div:nth-child(2){background:var(--accent-l);justify-content:center;text-align:center;color:var(--accent-d);font-weight:500}
-.trow>div:nth-child(3){justify-content:center;text-align:center;color:var(--muted);background:#FAF8F6}
-.trow.th>div{font-family:"Inter Tight";font-weight:600;font-size:1rem;padding:24px 20px}
+.trow>div:nth-child(2){background:var(--accent-l);justify-content:center;text-align:center;color:var(--accent-d);font-weight:600}
+.trow>div:nth-child(3),.trow>div:nth-child(4){justify-content:center;text-align:center;color:var(--muted)}
+.trow>div:nth-child(4){background:#FAF8F6}
+.trow.th>div{font-family:"Inter Tight";font-weight:600;font-size:1rem;padding:24px 18px}
 .trow.th>div:nth-child(2){background:var(--accent);color:#fff}
-.trow.th>div:nth-child(3){color:var(--ink)}
+.trow.th>div:nth-child(3),.trow.th>div:nth-child(4){color:var(--ink)}
+.tscroll{display:none}
 .note{text-align:center;font-size:.8rem;color:var(--muted);margin-top:20px}
 
 /* hotéis */
@@ -296,9 +298,13 @@ footer img{height:38px}
   .carousel-head{flex-direction:column;align-items:flex-start}
   .card{flex-basis:82vw}
   .rail{padding:4px 24px 8px;scroll-padding:0 24px}
-  .trow{grid-template-columns:1.2fr 1fr 1fr}
-  .trow>div{padding:18px 12px;font-size:.84rem}
-  .trow.th>div{font-size:.88rem;padding:18px 12px}
+  .table{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:16px}
+  .tin{min-width:620px}
+  .trow{grid-template-columns:110px 1.1fr 1fr 1fr}
+  .trow>div{padding:16px 12px;font-size:.82rem}
+  .trow>div:first-child{position:sticky;left:0;background:#fff;z-index:1;box-shadow:1px 0 0 var(--line)}
+  .trow.th>div{font-size:.85rem;padding:16px 12px}
+  .tscroll{display:block}
   .hlist{gap:64px}
   .mosaic{grid-template-columns:1fr 1fr;grid-template-rows:180px 140px 140px}
   .mosaic img:first-child{grid-column:span 2;grid-row:auto}
@@ -440,17 +446,19 @@ footer img{height:38px}
       <h2>Compare e escolha viajar com segurança</h2>
       <p>Na Mania de Viagem você só faz a mala. Segurança, logística e aéreo já estão resolvidos para você viver o Marrocos no seu ritmo.</p>
     </div>
-    <div class="table rv">
-      <div class="trow th"><div></div><div>Mania de Viagem</div><div>Por conta própria</div></div>
-      <div class="trow"><div>Segurança</div><div>Grupo, guia local e especialista sempre por perto</div><div>Sozinha em um país desconhecido</div></div>
-      <div class="trow"><div>Quem conduz</div><div>Especialista com 26 anos de experiência</div><div>Imprevistos resolvidos sozinha</div></div>
-      <div class="trow"><div>Hospedagem</div><div>Hotéis 4 estrelas e acampamento de luxo no Saara</div><div>Pesquisa e risco na escolha</div></div>
-      <div class="trow"><div>Quarto</div><div>Formulário de compatibilidade</div><div>Pagar single caro</div></div>
-      <div class="trow"><div>Deslocamentos</div><div>Transfers e tours privativos</div><div>Negociar transporte local</div></div>
-      <div class="trow"><div>Passagem aérea</div><div>Inclusa, saindo do Rio</div><div>Comprada por fora, no câmbio do dia</div></div>
-      <div class="trow"><div>Seguro e sala VIP</div><div>Inclusos no pacote</div><div>Custos extras à parte</div></div>
-      <div class="trow"><div>Companhia</div><div>Grupo exclusivo de mulheres</div><div>Viajar sem companhia</div></div>
-    </div>
+    <div class="table rv"><div class="tin">
+      <div class="trow th"><div></div><div>Mania de Viagem</div><div>Outros grupos de mulheres</div><div>Por conta própria</div></div>
+      <div class="trow"><div>Segurança</div><div>Grupo, guia local e especialista sempre por perto</div><div>Guia local, sem acompanhamento desde o Brasil</div><div>Sozinha em um país desconhecido</div></div>
+      <div class="trow"><div>Quem conduz</div><div>Especialista com 26 anos de experiência</div><div>Coordenador que encontra o grupo no destino</div><div>Imprevistos resolvidos sozinha</div></div>
+      <div class="trow"><div>Hospedagem</div><div>Hotéis 4 estrelas e acampamento de luxo no Saara</div><div>Hotéis mais simples e acampamento básico</div><div>Pesquisa e risco na escolha</div></div>
+      <div class="trow"><div>Quarto</div><div>Formulário de compatibilidade</div><div>Colega de quarto definida por sorteio</div><div>Pagar single caro</div></div>
+      <div class="trow"><div>Deslocamentos</div><div>Transfers e tours privativos</div><div>Ônibus compartilhado com outros turistas</div><div>Negociar transporte local</div></div>
+      <div class="trow"><div>Refeições</div><div>Café da manhã, 6 almoços e 2 jantares</div><div>Em geral, só café da manhã</div><div>Tudo por sua conta</div></div>
+      <div class="trow"><div>Passagem aérea</div><div>Inclusa, saindo do Rio</div><div>Comprada à parte</div><div>Comprada por fora, no câmbio do dia</div></div>
+      <div class="trow"><div>Seguro e sala VIP</div><div>Inclusos no pacote</div><div>Seguro básico e sem sala VIP</div><div>Custos extras à parte</div></div>
+      <div class="trow"><div>Tamanho do grupo</div><div>Grupo pequeno e exclusivo de mulheres</div><div>Grupos grandes, com menos atenção a cada uma</div><div>Viajar sem companhia</div></div>
+    </div></div>
+    <p class="note tscroll">Arraste a tabela para o lado para ver todas as colunas.</p>
   </div>
 </section>
 
