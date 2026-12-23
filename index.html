@@ -226,42 +226,16 @@ details .a{padding:0 0 24px;color:var(--muted);font-size:.97rem;max-width:640px}
 details .a ul{margin:6px 0 0 18px}
 
 /* comunidade */
-.community{position:relative;overflow:hidden;color:#fff;padding:120px 0 0;background:radial-gradient(900px 500px at 85% 10%,rgba(180,83,42,.55),transparent 60%),radial-gradient(700px 500px at 0% 100%,rgba(37,211,102,.18),transparent 60%),#16110E}
-.cgrid{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}
-.cpill{display:inline-flex;align-items:center;gap:10px;background:rgba(37,211,102,.16);border:1px solid rgba(37,211,102,.4);color:#BFF5D2;font-size:.8rem;font-weight:600;padding:8px 14px;border-radius:999px;margin-bottom:22px}
-.cpill svg{flex:none}
-.community h2{color:#fff;font-size:clamp(2.2rem,5vw,3.8rem);margin-bottom:18px}
-.community h2 .script{color:#FFB48C}
-.clead{font-size:1.1rem;color:rgba(255,255,255,.78);max-width:520px;margin-bottom:30px}
-.cbenefits{list-style:none;display:grid;gap:14px;margin-bottom:34px}
-.cbenefits li{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:14px 16px}
-.cbenefits .bi{flex:none;width:38px;height:38px;border-radius:10px;background:var(--accent);display:grid;place-items:center;font-size:1.05rem}
-.cbenefits b{display:block;font-family:"Inter Tight";font-weight:600;font-size:1rem;color:#fff}
-.cbenefits div{font-size:.9rem;color:rgba(255,255,255,.7);line-height:1.45}
-.cctas{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.wa-btn{background:#25D366;color:#0B2E17;font-weight:600;gap:14px;padding:18px 24px;box-shadow:0 16px 40px -14px rgba(37,211,102,.7)}
-.wa-btn svg path[fill]{fill:#0B2E17}
-.wa-btn>svg:first-child path{fill:#0B2E17}
-.wa-btn:hover{background:#1FBE5B}
-.cfree{font-size:.85rem;color:rgba(255,255,255,.6)}
-.collage{position:relative;height:560px}
-.pol{position:absolute;background:#fff;padding:10px 10px 0;border-radius:6px;box-shadow:0 30px 60px -20px rgba(0,0,0,.7);transition:transform .5s}
-.pol img{width:100%;height:calc(100% - 38px);object-fit:cover;border-radius:2px}
-.pol figcaption{white-space:nowrap;overflow:hidden;height:38px;display:flex;align-items:center;justify-content:center;font-family:Allura,cursive;font-size:1.45rem;color:var(--ink)}
-.pol:hover{transform:rotate(0) scale(1.04)!important;z-index:5}
-.p1{width:58%;height:330px;left:0;top:30px;transform:rotate(-6deg);z-index:2}
-.p2{width:50%;height:290px;right:0;top:0;transform:rotate(5deg);z-index:1}
-.p3{width:48%;height:270px;left:14%;bottom:0;transform:rotate(3deg);z-index:3}
-.p4{width:44%;height:250px;right:2%;bottom:30px;transform:rotate(-4deg);z-index:4}
-.cbadge{position:absolute;z-index:6;left:50%;top:48%;transform:translate(-50%,-50%);display:flex;gap:12px;align-items:center;background:#fff;color:var(--ink);padding:12px 16px 12px 12px;border-radius:16px;box-shadow:0 20px 50px -15px rgba(0,0,0,.6);white-space:nowrap;animation:floaty 4s ease-in-out infinite}
-.cbadge>svg{background:#25D366;border-radius:10px;padding:8px;width:40px;height:40px;flex:none}
-.cbadge b{display:block;font-family:"Inter Tight";font-size:.95rem}
-.cbadge span{font-size:.78rem;color:var(--muted)}
-@keyframes floaty{50%{transform:translate(-50%,calc(-50% - 8px))}}
-.cstrip{margin-top:90px;padding:0 0 0;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.ctrack{display:flex;gap:12px;width:max-content;animation:cscroll 60s linear infinite;padding-bottom:0}
-.ctrack img{width:240px;height:170px;object-fit:cover;border-radius:14px 14px 0 0;opacity:.9}
-@keyframes cscroll{to{transform:translateX(calc(-50% - 6px))}}
+.community{padding:80px 0;background:#fff;border-top:1px solid var(--line)}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.ccopy h2{font-size:clamp(1.6rem,3vw,2.3rem);margin-bottom:16px}
+.ccopy p{color:var(--muted);font-size:1rem;max-width:480px}
+.csign{font-family:Allura,cursive;font-size:1.9rem;color:var(--accent)!important;margin:10px 0 22px}
+.wa-btn{background:#1FA855;gap:12px;justify-content:flex-start;padding:15px 22px}
+.wa-btn:hover{background:#178A45}
+.cphotos{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:170px 170px;gap:10px}
+.cphotos img{width:100%;height:100%;object-fit:cover;border-radius:14px}
+.cphotos .c1{grid-row:span 2}
 /* final */
 .final{position:relative;color:#fff;padding:150px 0 120px;background:#0d0907;overflow:hidden}
 .final .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
@@ -341,22 +315,10 @@ footer img{height:38px}
   .stats b{font-size:1.15rem}
   .roommate{flex-direction:column;align-items:flex-start;padding:28px}
   .strip{font-size:.78rem}
-  .community{padding-top:84px}
-  .cgrid{grid-template-columns:1fr;gap:48px}
-  .collage{height:480px}
-  .pol{padding:7px 7px 0}
-  .pol img{height:calc(100% - 32px)}
-  .pol figcaption{height:32px;font-size:1.15rem}
-  .p1{width:52%;height:210px;left:0;top:0}
-  .p2{width:50%;height:200px;right:0;top:24px}
-  .p3{width:50%;height:200px;left:3%;top:250px;bottom:auto}
-  .p4{width:48%;height:190px;right:1%;top:262px;bottom:auto}
-  .cbadge{top:auto;bottom:-6px;transform:translateX(-50%);animation:none;padding:10px 12px 10px 10px}
-  .collage{margin-bottom:20px}
-  .cbadge b{font-size:.85rem}.cbadge span{font-size:.72rem}
+  .community{padding:64px 0}
+  .cgrid{grid-template-columns:1fr;gap:32px}
+  .cphotos{grid-template-rows:130px 130px}
   .wa-btn{width:100%}
-  .cstrip{margin-top:60px}
-  .ctrack img{width:180px;height:130px}
 }
 </style>
 </head>
@@ -570,6 +532,24 @@ footer img{height:38px}
   </div>
 </section>
 
+<!-- 7b. GRUPO WHATSAPP -->
+<section class="community" id="comunidade">
+  <div class="wrap cgrid">
+    <div class="ccopy rv">
+      <span class="kicker">Grupo de WhatsApp</span>
+      <h2>Quer saber das próximas viagens antes de todo mundo?</h2>
+      <p>No nosso grupo eu aviso primeiro quando abro um roteiro novo. Também compartilho fotos dos grupos, dicas de mala e documentos e as datas das próximas saídas.</p>
+      <p class="csign">Suellen Ribeiro</p>
+      <a class="btn wa-btn" href="https://chat.whatsapp.com/LSnjydJaNE0BxY6H56ppME" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM12 0a12 12 0 0 0-10.3 18L0 24l6.2-1.6A12 12 0 1 0 12 0z"/></svg><span>Entrar no grupo</span></a>
+    </div>
+    <div class="cphotos rv">
+      <img class="c1" src="https://maniadeviagem.com.br/wp-content/uploads/2024/10/VIAGEM-GRUPO-DE-MULHERES-2.jpg" alt="Grupo Mania de Viagem">
+      <img class="c2" src="https://maniadeviagem.com.br/wp-content/uploads/2024/10/VIAGEM-GRUPO-DE-MULHERES-4.jpg" alt="Grupo Mania de Viagem">
+      <img class="c3" src="https://maniadeviagem.com.br/wp-content/uploads/2024/10/VIAGEM-GRUPO-DE-MULHERES-7.jpg" alt="Grupo Mania de Viagem">
+    </div>
+  </div>
+</section>
+
 <!-- 8. FAQ -->
 <section class="faq soft" id="duvidas">
   <div class="wrap grid">
@@ -594,35 +574,6 @@ footer img{height:38px}
       <details><summary>O roteiro pode mudar?</summary><div class="a">Saídas em grupo seguem o cronograma estabelecido. O operador local pode ajustar a ordem para melhor acomodar o grupo. Serviços cancelados por condições climáticas são reembolsados em 100%.</div></details>
     </div>
   </div>
-</section>
-
-<!-- 8b. GRUPO WHATSAPP -->
-<section class="community" id="comunidade">
-  <div class="wrap cgrid">
-    <div class="ccopy rv">
-      <span class="cpill"><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM12 0a12 12 0 0 0-10.3 18L0 24l6.2-1.6A12 12 0 1 0 12 0z"/></svg><span>Comunidade Mania de Viagem no WhatsApp</span></span>
-      <h2>Suas próximas férias começam <span class="script">aqui</span></h2>
-      <p class="clead">Entre no nosso grupo e acompanhe de perto os roteiros, os bastidores das viagens e as novas saídas antes de todo mundo.</p>
-      <ul class="cbenefits">
-        <li><span class="bi">✈</span><div><b>Novos roteiros em primeira mão</b>Datas e destinos chegam primeiro para quem está no grupo.</div></li>
-        <li><span class="bi">★</span><div><b>Vagas abrem antes para a comunidade</b>Os grupos lotam rápido. Quem está lá garante antes.</div></li>
-        <li><span class="bi">♥</span><div><b>Bastidores e dicas da Suellen</b>Fotos das viagens, dicas de mala, documentos e destinos.</div></li>
-        <li><span class="bi">☀</span><div><b>Mulheres que amam viajar como você</b>Conheça quem já viaja com a gente e quem vai viajar.</div></li>
-      </ul>
-      <div class="cctas">
-        <a class="btn wa-btn" href="https://chat.whatsapp.com/LSnjydJaNE0BxY6H56ppME" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM12 0a12 12 0 0 0-10.3 18L0 24l6.2-1.6A12 12 0 1 0 12 0z"/></svg><span>Quero entrar no grupo</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <span class="cfree">Gratuito • Entre em 1 clique</span>
-      </div>
-    </div>
-    <div class="collage rv">
-      <figure class="pol p1"><img src="https://maniadeviagem.com.br/wp-content/uploads/2024/10/VIAGEM-GRUPO-DE-MULHERES-2.jpg" alt="Grupo Mania de Viagem"><figcaption>Nossos grupos</figcaption></figure>
-      <figure class="pol p2"><img src="https://images.unsplash.com/photo-1583856073081-d75a4b9ce95b?w=800&q=80&auto=format&fit=crop" alt="Marrakech"><figcaption>Marrakech</figcaption></figure>
-      <figure class="pol p3"><img src="https://maniadeviagem.com.br/wp-content/uploads/2024/10/VIAGEM-GRUPO-DE-MULHERES-4.jpg" alt="Grupo Mania de Viagem"><figcaption>Amizades para a vida</figcaption></figure>
-      <figure class="pol p4"><img src="https://images.unsplash.com/photo-1613169620329-6785c004d900?w=800&q=80&auto=format&fit=crop" alt="Noite no Saara"><figcaption>Noite no Saara</figcaption></figure>
-      <div class="cbadge"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM12 0a12 12 0 0 0-10.3 18L0 24l6.2-1.6A12 12 0 1 0 12 0z"/></svg><div><b>Grupo Mania de Viagem</b><span>Novos roteiros chegam aqui primeiro</span></div></div>
-    </div>
-  </div>
-  <div class="cstrip"><div class="ctrack"><img src="https://maniadeviagem.com.br/wp-content/uploads/2024/10/VIAGEM-GRUPO-DE-MULHERES-2.jpg" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1583856073081-d75a4b9ce95b?w=700&q=80&auto=format&fit=crop" alt="" loading="lazy"><img src="https://maniadeviagem.com.br/wp-content/uploads/2024/10/VIAGEM-GRUPO-DE-MULHERES-3.jpg" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1662009867642-933d25d401fe?w=700&q=80&auto=format&fit=crop" alt="" loading="lazy"><img src="https://maniadeviagem.com.br/wp-content/uploads/2024/10/VIAGEM-GRUPO-DE-MULHERES-4.jpg" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1729456229097-e60798212180?w=700&q=80&auto=format&fit=crop" alt="" loading="lazy"><img src="https://maniadeviagem.com.br/wp-content/uploads/2024/10/VIAGEM-GRUPO-DE-MULHERES-6.jpg" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1553522988-509e7645287d?w=700&q=80&auto=format&fit=crop" alt="" loading="lazy"><img src="https://maniadeviagem.com.br/wp-content/uploads/2024/10/VIAGEM-GRUPO-DE-MULHERES-7.jpg" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1719084198651-5ac167cb3e6e?w=700&q=80&auto=format&fit=crop" alt="" loading="lazy"><img src="https://maniadeviagem.com.br/wp-content/uploads/2024/10/VIAGEM-GRUPO-DE-MULHERES.jpg" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1613169620329-6785c004d900?w=700&q=80&auto=format&fit=crop" alt="" loading="lazy"><img src="https://maniadeviagem.com.br/wp-content/uploads/2024/10/VIAGEM-GRUPO-DE-MULHERES-2.jpg" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1583856073081-d75a4b9ce95b?w=700&q=80&auto=format&fit=crop" alt="" loading="lazy"><img src="https://maniadeviagem.com.br/wp-content/uploads/2024/10/VIAGEM-GRUPO-DE-MULHERES-3.jpg" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1662009867642-933d25d401fe?w=700&q=80&auto=format&fit=crop" alt="" loading="lazy"><img src="https://maniadeviagem.com.br/wp-content/uploads/2024/10/VIAGEM-GRUPO-DE-MULHERES-4.jpg" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1729456229097-e60798212180?w=700&q=80&auto=format&fit=crop" alt="" loading="lazy"><img src="https://maniadeviagem.com.br/wp-content/uploads/2024/10/VIAGEM-GRUPO-DE-MULHERES-6.jpg" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1553522988-509e7645287d?w=700&q=80&auto=format&fit=crop" alt="" loading="lazy"><img src="https://maniadeviagem.com.br/wp-content/uploads/2024/10/VIAGEM-GRUPO-DE-MULHERES-7.jpg" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1719084198651-5ac167cb3e6e?w=700&q=80&auto=format&fit=crop" alt="" loading="lazy"><img src="https://maniadeviagem.com.br/wp-content/uploads/2024/10/VIAGEM-GRUPO-DE-MULHERES.jpg" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1613169620329-6785c004d900?w=700&q=80&auto=format&fit=crop" alt="" loading="lazy"></div></div>
 </section>
 
 <!-- 9. FINAL -->
